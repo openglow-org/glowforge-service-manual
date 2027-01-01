@@ -426,6 +426,24 @@ body,
   box-shadow: 0 0 0 0.1rem #000000, inset 0 0 0 0.1rem #000000;
   animation: og-ring 0.7s ease-out 3;
 }
+/* The drawings of the home page. The name of a component that has a section is
+ * a link, placed over the drawing in percent of the picture. */
+.md-typeset .part-map .go {
+  position: absolute;
+  border-radius: 0.2rem;
+}
+.md-typeset .part-map .go:hover,
+.md-typeset .part-map .go:focus-visible {
+  outline: 0.15rem solid #ffe100;
+  box-shadow: 0 0 0 0.2rem #000000;
+}
+@media screen and (max-width: 44.9375em) {
+  .md-typeset figure.unit .part-map,
+  .md-typeset figure.unit .part-map img {
+    min-width: 46rem;
+  }
+}
+
 /* The color of the reference of a point: the same four as on the photos. */
 .md-typeset .ref {
   display: inline-block;
