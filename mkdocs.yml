@@ -70,6 +70,7 @@ markdown_extensions:
       auto_append:
         - includes/abbreviations.md
         - includes/links.md
+        - includes/links-head.md
         - includes/links-control.md
         - includes/links-interconnect.md
         - includes/links-hinge.md
@@ -164,6 +165,14 @@ nav:
       - Test points: control-board/test-points.md
       - Board drawings: control-board/board-drawings.md
       - Schematic: control-board/schematic.md
+  - Head board:
+      - head-board/index.md
+      - Connectors: head-board/connectors.md
+      - Theory of operation: head-board/theory.md
+      - Checks and fault finding: head-board/service.md
+      - Test points: head-board/test-points.md
+      - Board drawings: head-board/board-drawings.md
+      - Schematic: head-board/schematic.md
   - Contribute:
       - contribute/index.md
       - Contributors and credits: contribute/contributors.md

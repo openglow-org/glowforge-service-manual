@@ -40,6 +40,7 @@ Each major system of the machine has its own section.
 | [Hinge board](hinge-board/index.md) | Connectors, theory of operation, checks and fault finding, board drawings, schematic |
 | [Interconnect board](interconnect-board/index.md) | Connectors, theory of operation, checks and fault finding, test points, board drawings, schematic |
 | [Main control board](control-board/index.md) | Connectors, theory of operation, checks and fault finding, test points, board drawings, schematic |
+| [Head board](head-board/index.md) | Connectors, theory of operation, checks and fault finding, test points, board drawings, schematic |
 
 ## The machine as a whole
 
