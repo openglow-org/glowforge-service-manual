@@ -16,7 +16,7 @@ Letter page, landscape.
 
 <figure markdown class="sheet">
 
-[![Hinge board: lid cable connection](images/schematic.svg)](images/schematic.svg)
+[![Lid cable connection](images/schematic.svg)](images/schematic.svg)
 
 </figure>
 

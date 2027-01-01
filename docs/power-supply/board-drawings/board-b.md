@@ -10,13 +10,13 @@ description: HV board 005-455 Rev 8, both sides, ground areas and supply rails
 HV board 005-455 Rev 8, underside 005-454. The colors and signs are explained on
 [Board drawings](index.md#reading-the-drawings).
 
-## Component side
+## Top side
 
 <figure markdown>
 
 <div class="part-map" markdown>
 
-[![Board B, component side](../images/boards/b-top.svg){ style="aspect-ratio:534.07/677.44" }](../images/boards/b-top.svg)
+[![Board B, top side](../images/boards/b-top.svg){ style="aspect-ratio:534.07/677.44" }](../images/boards/b-top.svg)
 
 <a id="b-j4" class="part" style="left:60.73%;top:78.95%;width:16.6%;height:3.56%"></a>
 <a id="b-j5" class="part" style="left:63.64%;top:54.42%;width:13.2%;height:3.51%"></a>
@@ -61,7 +61,7 @@ HV board 005-455 Rev 8, underside 005-454. The colors and signs are explained on
 
 </div>
 
-<figcaption markdown="span">Board B, component side</figcaption>
+<figcaption markdown="span">Board B, top side</figcaption>
 
 </figure>
 
@@ -113,9 +113,9 @@ J2 are the headers of the supervisor board.
 
 <figure markdown>
 
-[![Board B, ground areas and circuits, seen from the component side](../images/boards/b-areas.svg)](../images/boards/b-areas.svg)
+[![Board B, ground areas and circuits, seen from the top side](../images/boards/b-areas.svg)](../images/boards/b-areas.svg)
 
-<figcaption markdown="span">Board B, ground areas and circuits, seen from the component side</figcaption>
+<figcaption markdown="span">Board B, ground areas and circuits, seen from the top side</figcaption>
 
 </figure>
 
@@ -123,20 +123,20 @@ J2 are the headers of the supervisor board.
 connected to the mains. The white band is the isolation gap: T1, T2, CY1, U5 and the
 supervisor bridge it.
 
-## Supply rails at the solder side
+## Supply rails, bottom side
 
 <figure markdown>
 
-[![Board B, supply rails at the solder side](../images/boards/b-rails.svg)](../images/boards/b-rails.svg)
+[![Board B, supply rails, bottom side](../images/boards/b-rails.svg)](../images/boards/b-rails.svg)
 
-<figcaption markdown="span">Board B, supply rails at the solder side</figcaption>
+<figcaption markdown="span">Board B, supply rails, bottom side</figcaption>
 
 </figure>
 
 HB low end = HB_NEG_B. It is not PGND: it floats when the buck stage runs. +40 V
 includes both sides of the current shunt R54 and R55.
 
-## Solder side with part names
+## Bottom side with part names
 
 ### Upper left
 
@@ -144,7 +144,7 @@ includes both sides of the current shunt R54 and R55.
 
 <div class="part-map" markdown>
 
-[![Board B, solder side, upper left](../images/boards/b-solder-upper-left.svg){ style="aspect-ratio:547.92/627.72" }](../images/boards/b-solder-upper-left.svg)
+[![Board B, bottom side, upper left](../images/boards/b-solder-upper-left.svg){ style="aspect-ratio:547.92/627.72" }](../images/boards/b-solder-upper-left.svg)
 
 <a id="b-d20" class="part" style="left:29.1%;top:20.05%;width:3.25%;height:1.31%"></a>
 <a id="b-r58" class="part" style="left:26.13%;top:21.79%;width:4.88%;height:1.89%"></a>
@@ -224,7 +224,7 @@ includes both sides of the current shunt R54 and R55.
 
 <div class="part-map" markdown>
 
-[![Board B, solder side, upper right](../images/boards/b-solder-upper-right.svg){ style="aspect-ratio:498.95/620.65" }](../images/boards/b-solder-upper-right.svg)
+[![Board B, bottom side, upper right](../images/boards/b-solder-upper-right.svg){ style="aspect-ratio:498.95/620.65" }](../images/boards/b-solder-upper-right.svg)
 
 <a id="b-r25" class="part" style="left:3.4%;top:66.19%;width:1.99%;height:3.51%"></a>
 <a id="b-r23" class="part" style="left:5.81%;top:66.14%;width:2.0%;height:3.51%"></a>
@@ -276,7 +276,7 @@ includes both sides of the current shunt R54 and R55.
 
 <div class="part-map" markdown>
 
-[![Board B, solder side, lower part](../images/boards/b-solder-lower.svg){ style="aspect-ratio:435.48/646.98" }](../images/boards/b-solder-lower.svg)
+[![Board B, bottom side, lower part](../images/boards/b-solder-lower.svg){ style="aspect-ratio:435.48/646.98" }](../images/boards/b-solder-lower.svg)
 
 <a id="b-c44" class="part" style="left:24.76%;top:8.65%;width:4.51%;height:1.46%"></a>
 <a id="b-c30" class="part" style="left:44.32%;top:6.96%;width:2.19%;height:3.48%"></a>

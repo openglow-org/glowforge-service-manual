@@ -27,7 +27,7 @@ Follow this order when you take the boards out of the supply, and go through the
 
 - The DC-DC board pulls out of its socket.
 - C306 comes off together with its board 006-082. Two tabs are soldered into slots of Board A, and gray glue can hold the board to RT1.
-- The HV control board, the isolator board and the supervisor sit on headers. **Leave the supervisor in place:** it is soldered to 25 pins, and Board B is likely to be damaged. All its signals can be reached at the solder side of Board B.
+- The HV control board, the isolator board and the supervisor sit on headers. **Leave the supervisor in place:** it is soldered to 25 pins, and Board B is likely to be damaged. All its signals can be reached at the bottom side of Board B.
 
 ## Before the first power-up
 

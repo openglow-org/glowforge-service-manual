@@ -10,13 +10,13 @@ description: Mains board 005-446 Rev 6, both sides, ground areas and supply rail
 Mains board 005-446 Rev 6, underside 005-445. The colors and signs are explained on
 [Board drawings](index.md#reading-the-drawings).
 
-## Component side
+## Top side
 
 <figure markdown>
 
 <div class="part-map" markdown>
 
-[![Board A, component side](../images/boards/a-top.svg){ style="aspect-ratio:551.61/523.2" }](../images/boards/a-top.svg)
+[![Board A, top side](../images/boards/a-top.svg){ style="aspect-ratio:551.61/523.2" }](../images/boards/a-top.svg)
 
 <a id="a-j8" class="part" style="left:3.66%;top:12.06%;width:15.55%;height:4.69%"></a>
 <a id="a-j5" class="part" style="left:12.09%;top:5.54%;width:4.15%;height:6.49%"></a>
@@ -72,7 +72,7 @@ Mains board 005-446 Rev 6, underside 005-445. The colors and signs are explained
 
 </div>
 
-<figcaption markdown="span">Board A, component side</figcaption>
+<figcaption markdown="span">Board A, top side</figcaption>
 
 </figure>
 
@@ -97,9 +97,9 @@ The pins are on [Power connectors and cables](../boards-and-connectors.md#power-
 
 <figure markdown>
 
-[![Board A, ground areas and circuits, seen from the component side](../images/boards/a-areas.svg)](../images/boards/a-areas.svg)
+[![Board A, ground areas and circuits, seen from the top side](../images/boards/a-areas.svg)](../images/boards/a-areas.svg)
 
-<figcaption markdown="span">Board A, ground areas and circuits, seen from the component side</figcaption>
+<figcaption markdown="span">Board A, ground areas and circuits, seen from the top side</figcaption>
 
 </figure>
 
@@ -107,20 +107,20 @@ The pins are on [Power connectors and cables](../boards-and-connectors.md#power-
 to the mains. The white band is the isolation gap: TX1, U602 and the isolator board
 bridge it. J1 to J3, J5 and J8 carry 12 V. J506 carries 400 V to Board B.
 
-## Supply rails at the solder side
+## Supply rails, bottom side
 
 <figure markdown>
 
-[![Board A, supply rails at the solder side](../images/boards/a-rails.svg)](../images/boards/a-rails.svg)
+[![Board A, supply rails, bottom side](../images/boards/a-rails.svg)](../images/boards/a-rails.svg)
 
-<figcaption markdown="span">Board A, supply rails at the solder side</figcaption>
+<figcaption markdown="span">Board A, supply rails, bottom side</figcaption>
 
 </figure>
 
 HB low end = HB_NEG_A. It is not PGND: it floats when the buck stage runs. R317 and
 R318 (0.05 Ω together) sit between the bridge minus and PGND.
 
-## Solder side with part names
+## Bottom side with part names
 
 ### Upper left
 
@@ -128,7 +128,7 @@ R318 (0.05 Ω together) sit between the bridge minus and PGND.
 
 <div class="part-map" markdown>
 
-[![Board A, solder side, upper left](../images/boards/a-solder-upper-left.svg){ style="aspect-ratio:536.2/624" }](../images/boards/a-solder-upper-left.svg)
+[![Board A, bottom side, upper left](../images/boards/a-solder-upper-left.svg){ style="aspect-ratio:536.2/624" }](../images/boards/a-solder-upper-left.svg)
 
 <a id="a-r8" class="part" style="left:29.31%;top:5.71%;width:2.1%;height:4.77%"></a>
 <a id="a-r56" class="part" style="left:47.76%;top:5.86%;width:1.87%;height:4.26%"></a>
@@ -182,7 +182,7 @@ R318 (0.05 Ω together) sit between the bridge minus and PGND.
 
 <div class="part-map" markdown>
 
-[![Board A, solder side, upper right](../images/boards/a-solder-upper-right.svg){ style="aspect-ratio:536.2/624" }](../images/boards/a-solder-upper-right.svg)
+[![Board A, bottom side, upper right](../images/boards/a-solder-upper-right.svg){ style="aspect-ratio:536.2/624" }](../images/boards/a-solder-upper-right.svg)
 
 <a id="a-c31" class="part" style="left:74.04%;top:5.07%;width:6.07%;height:2.82%"></a>
 <a id="a-c32" class="part" style="left:74.1%;top:9.71%;width:2.18%;height:4.07%"></a>
@@ -217,7 +217,7 @@ R318 (0.05 Ω together) sit between the bridge minus and PGND.
 
 <div class="part-map" markdown>
 
-[![Board A, solder side, lower left](../images/boards/a-solder-lower-left.svg){ style="aspect-ratio:548.7/510" }](../images/boards/a-solder-lower-left.svg)
+[![Board A, bottom side, lower left](../images/boards/a-solder-lower-left.svg){ style="aspect-ratio:548.7/510" }](../images/boards/a-solder-lower-left.svg)
 
 <a id="a-r9" class="part" style="left:52.18%;top:8.4%;width:3.78%;height:1.58%"></a>
 <a id="a-r21" class="part" style="left:52.19%;top:10.57%;width:3.78%;height:1.58%"></a>
@@ -285,7 +285,7 @@ R318 (0.05 Ω together) sit between the bridge minus and PGND.
 
 <div class="part-map" markdown>
 
-[![Board A, solder side, lower right](../images/boards/a-solder-lower-right.svg){ style="aspect-ratio:536.2/624" }](../images/boards/a-solder-lower-right.svg)
+[![Board A, bottom side, lower right](../images/boards/a-solder-lower-right.svg){ style="aspect-ratio:536.2/624" }](../images/boards/a-solder-lower-right.svg)
 
 <a id="a-d602" class="part" style="left:8.31%;top:9.28%;width:8.73%;height:3.01%"></a>
 <a id="a-r514" class="part" style="left:43.43%;top:8.33%;width:4.68%;height:1.82%"></a>

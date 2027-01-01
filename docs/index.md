@@ -24,11 +24,11 @@ hardware itself.
       looking for basic, routine maintenance instructions.
     - **Everything in here would likely void your warranty.**
 
-!!! warning "Draft"
+!!! warning "No warranty"
 
-    **This manual is a draft.** It was reverse engineered from the hardware.
-    It is not guaranteed to be complete or accurate, and it comes **without any
-    warranty. Use it at your own risk.**
+    This manual was reverse engineered from the hardware. It is not guaranteed
+    to be complete or accurate, and it comes **without any warranty. Use it at
+    your own risk.**
 
 ## The systems
 
@@ -37,9 +37,9 @@ Each major system of the machine has its own section.
 | System | What the section has |
 |---|---|
 | [Power supply](power-supply/index.md) | Theory of operation, schematic, board drawings, test points, nominal voltages, performance test, fault finding, adjustments, parts |
-| [Hinge board](hinge-board/index.md) | What is on every pin, checks and fault finding, board drawings, schematic |
-| [Interconnect board](interconnect-board/index.md) | What is on every pin, checks and fault finding, test points, board drawings, schematic |
-| [Main control board](control-board/index.md) | What is on every pin, checks and fault finding, test points, board drawings, schematic |
+| [Hinge board](hinge-board/index.md) | Connectors, theory of operation, checks and fault finding, board drawings, schematic |
+| [Interconnect board](interconnect-board/index.md) | Connectors, theory of operation, checks and fault finding, test points, board drawings, schematic |
+| [Main control board](control-board/index.md) | Connectors, theory of operation, checks and fault finding, test points, board drawings, schematic |
 
 ## The machine as a whole
 

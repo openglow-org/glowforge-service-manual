@@ -12,14 +12,15 @@ description: Line drawings of the hinge board with part names, supply rails and 
     Read [Safety](/safety/) first.
 
 Line drawings, to scale, drawn from photos. They show version v08. Squares are 10 mm.
+Top side: the side with both connectors and all parts.
 
-## Front side
+## Top side
 
 <figure markdown>
 
 <div class="part-map" markdown>
 
-[![Hinge board, front side](images/board-front.svg){ style="aspect-ratio:538.08/454.26" }](images/board-front.svg)
+[![Hinge board, top side](images/board-front.svg){ style="aspect-ratio:538.08/454.26" }](images/board-front.svg)
 
 <a id="hinge-cx1" class="part" style="left:49.08%;top:50.00%;width:1.62%;height:4.38%"></a>
 <a id="hinge-cx2" class="part" style="left:51.87%;top:50.00%;width:1.62%;height:4.38%"></a>
@@ -52,15 +53,26 @@ Line drawings, to scale, drawn from photos. They show version v08. Squares are 1
 
 </div>
 
-<figcaption markdown="span">Front side. The brown numbers are pin numbers of J1 and J2. RX3 to RX6 are empty from the factory.</figcaption>
+<figcaption markdown="span">Top side. The brown numbers are pin numbers of J1 and J2. RX3 to RX6 are empty from the factory.</figcaption>
 
 </figure>
 
-## Supply rails and returns
+## Bottom side
 
 <figure markdown>
 
-[![Hinge board, supply rails and returns](images/board-rails.svg)](images/board-rails.svg)
+[![Hinge board, bottom side](images/board-back.svg)](images/board-back.svg)
+
+<figcaption markdown="span">Seen from the bottom side: the board is turned over like a page of a book, so left and right change places and the letters run backward. This side has no parts. Dashed: J1 and J2 on the top side.</figcaption>
+
+</figure>
+
+
+## Supply rails
+
+<figure markdown>
+
+[![Hinge board, supply rails, top side](images/board-rails.svg)](images/board-rails.svg)
 
 <figcaption markdown="span">Pads and pins in the color of their rail. White: signal, or not connected.</figcaption>
 
@@ -73,48 +85,38 @@ Line drawings, to scale, drawn from photos. They show version v08. Squares are 1
 | <span class="sw" style="--c:#f4c20d"></span> | 3V3_RTN, return of the 3.3 V | <span class="sw" style="--c:#ff7a00"></span> | 12V_RTN, return of the 12 V |
 | <span class="sw" style="--c:#1d3f8f"></span> | GND |  |  |
 
-## Back side
-
-<figure markdown>
-
-[![Hinge board, back side](images/board-back.svg)](images/board-back.svg)
-
-<figcaption markdown="span">The board turned over like a page of a book. The back carries no parts. Dashed: J1 and J2 on the front.</figcaption>
-
-</figure>
-
 ## Part finder
 
 Click a name to see the part marked on the drawing. Parts without a value carry no
 marking.
 
-| Part | Square | Value | What it does |
-|---|---|---|---|
-| [CX1][hinge-CX1] | C3 |  | 3.3 V filter, main board side |
-| [CX2][hinge-CX2] | C3 |  | 3.3 V filter, main board side |
-| [CX3][hinge-CX3] | C3 |  | 3.3 V filter, main board side |
-| [CX4][hinge-CX4] | C3 |  | 3.3 V filter, main board side |
-| [CX5][hinge-CX5] | D3 |  | 3.3 V filter, lid side |
-| [CX6][hinge-CX6] | D3 |  | 3.3 V filter, lid side |
-| [CX7][hinge-CX7] | D3 |  | 3.3 V filter, lid side |
-| [CX8][hinge-CX8] | D3 |  | 3.3 V filter, lid side |
-| [CX9][hinge-CX9] | C3 |  | 12 V filter, main board side |
-| [CX10][hinge-CX10] | C3 |  | 12 V filter, main board side |
-| [CX11][hinge-CX11] | C3 |  | 12 V filter, main board side |
-| [CX12][hinge-CX12] | C3 |  | 12 V filter, main board side |
-| [CX13][hinge-CX13] | D3 |  | 12 V filter, lid side |
-| [CX14][hinge-CX14] | D3 |  | 12 V filter, lid side |
-| [CX15][hinge-CX15] | E3 |  | 12 V filter, lid side |
-| [CX16][hinge-CX16] | E3 |  | 12 V filter, lid side |
-| [HX1][hinge-HX1] | E1 |  | Mounting hole with metal ring |
-| [HX2][hinge-HX2] | E4 |  | Mounting hole with metal ring |
-| [J1][hinge-J1] | E3 |  | Lid cable, 40 contacts |
-| [J2][hinge-J2] | B4 |  | Main control board J4, 31 pins |
-| [LX1][hinge-LX1] | D3 | ferrite bead | 3.3 V filter, bead between the two sides |
-| [LX2][hinge-LX2] | D4 | ferrite bead | 12 V filter, bead between the two sides |
-| [RX1][hinge-RX1] | E3 | 0 Ω | Joins the 3.3 V return to GND |
-| [RX2][hinge-RX2] | E3 | 0 Ω | Joins the 3.3 V return to GND |
-| [RX3][hinge-RX3] | E1 |  | GND to the ring HX1, not fitted |
-| [RX4][hinge-RX4] | E1 |  | GND to the ring HX1, not fitted |
-| [RX5][hinge-RX5] | E4 |  | GND to the ring HX2, not fitted |
-| [RX6][hinge-RX6] | E4 |  | GND to the ring HX2, not fitted |
+| Part | Square | Value | What it does | Sheet |
+|---|---|---|---|---|
+| [CX1][hinge-CX1] | C3 |  | 3.3 V filter, main board side | [1](schematic.md) |
+| [CX2][hinge-CX2] | C3 |  | 3.3 V filter, main board side | [1](schematic.md) |
+| [CX3][hinge-CX3] | C3 |  | 3.3 V filter, main board side | [1](schematic.md) |
+| [CX4][hinge-CX4] | C3 |  | 3.3 V filter, main board side | [1](schematic.md) |
+| [CX5][hinge-CX5] | D3 |  | 3.3 V filter, lid side | [1](schematic.md) |
+| [CX6][hinge-CX6] | D3 |  | 3.3 V filter, lid side | [1](schematic.md) |
+| [CX7][hinge-CX7] | D3 |  | 3.3 V filter, lid side | [1](schematic.md) |
+| [CX8][hinge-CX8] | D3 |  | 3.3 V filter, lid side | [1](schematic.md) |
+| [CX9][hinge-CX9] | C3 |  | 12 V filter, main board side | [1](schematic.md) |
+| [CX10][hinge-CX10] | C3 |  | 12 V filter, main board side | [1](schematic.md) |
+| [CX11][hinge-CX11] | C3 |  | 12 V filter, main board side | [1](schematic.md) |
+| [CX12][hinge-CX12] | C3 |  | 12 V filter, main board side | [1](schematic.md) |
+| [CX13][hinge-CX13] | D3 |  | 12 V filter, lid side | [1](schematic.md) |
+| [CX14][hinge-CX14] | D3 |  | 12 V filter, lid side | [1](schematic.md) |
+| [CX15][hinge-CX15] | E3 |  | 12 V filter, lid side | [1](schematic.md) |
+| [CX16][hinge-CX16] | E3 |  | 12 V filter, lid side | [1](schematic.md) |
+| [HX1][hinge-HX1] | E1 |  | Mounting hole with metal ring | [1](schematic.md) |
+| [HX2][hinge-HX2] | E4 |  | Mounting hole with metal ring | [1](schematic.md) |
+| [J1][hinge-J1] | E3 |  | Lid cable, 40 contacts | [1](schematic.md) |
+| [J2][hinge-J2] | B4 |  | Main control board J4, 31 pins | [1](schematic.md) |
+| [LX1][hinge-LX1] | D3 | ferrite bead | 3.3 V filter, bead between the two sides | [1](schematic.md) |
+| [LX2][hinge-LX2] | D4 | ferrite bead | 12 V filter, bead between the two sides | [1](schematic.md) |
+| [RX1][hinge-RX1] | E3 | 0 Ω | Joins the 3.3 V return to GND | [1](schematic.md) |
+| [RX2][hinge-RX2] | E3 | 0 Ω | Joins the 3.3 V return to GND | [1](schematic.md) |
+| [RX3][hinge-RX3] | E1 |  | GND to the ring HX1, not fitted | [1](schematic.md) |
+| [RX4][hinge-RX4] | E1 |  | GND to the ring HX1, not fitted | [1](schematic.md) |
+| [RX5][hinge-RX5] | E4 |  | GND to the ring HX2, not fitted | [1](schematic.md) |
+| [RX6][hinge-RX6] | E4 |  | GND to the ring HX2, not fitted | [1](schematic.md) |

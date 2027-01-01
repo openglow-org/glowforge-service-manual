@@ -12,7 +12,7 @@ The colors and signs are explained on
 
 ## Supervisor board
 
-005-482 Rev 2. Squares are 10 mm. The other side (005-481) carries no parts. J1 and
+005-482 Rev 2. Squares are 10 mm. The bottom side (005-481) carries no parts. J1 and
 J2 are soldered into SUPERVISOR1 on Board B.
 
 <figure markdown>
@@ -168,13 +168,13 @@ J2 are soldered into SUPERVISOR1 on Board B.
 
 005-730 Rev 3. J1 plugs into J1 on Board B. Squares are 5 mm. The whole board uses
 GND and runs from +12 V standby. VR1 and VR2, the two trimmers, sit on the
-other side.
+bottom side.
 
 <figure markdown>
 
 <div class="part-map" markdown>
 
-[![HV control board, component side](../images/boards/hv-control.svg){ style="aspect-ratio:339.7/350.2" }](../images/boards/hv-control.svg)
+[![HV control board, top side](../images/boards/hv-control.svg){ style="aspect-ratio:339.7/350.2" }](../images/boards/hv-control.svg)
 
 <a id="h-r1" class="part" style="left:46.1%;top:19.48%;width:7.53%;height:2.29%"></a>
 <a id="h-c1" class="part" style="left:66.25%;top:14.7%;width:7.87%;height:2.7%"></a>
@@ -218,7 +218,7 @@ other side.
 
 </div>
 
-<figcaption markdown="span">HV control board, component side</figcaption>
+<figcaption markdown="span">HV control board, top side</figcaption>
 
 </figure>
 
@@ -226,7 +226,7 @@ other side.
 
 <div class="part-map" markdown>
 
-[![HV control board, other side (005-729)](../images/boards/hv-control-back.svg){ style="aspect-ratio:339.7/350.2" }](../images/boards/hv-control-back.svg)
+[![HV control board, bottom side (005-729)](../images/boards/hv-control-back.svg){ style="aspect-ratio:339.7/350.2" }](../images/boards/hv-control-back.svg)
 
 <a id="h-d3" class="part" style="left:40.13%;top:8.75%;width:5.0%;height:14.32%"></a>
 <a id="h-r17" class="part" style="left:41.17%;top:25.57%;width:2.64%;height:8.99%"></a>
@@ -251,14 +251,14 @@ other side.
 
 </div>
 
-<figcaption markdown="span">HV control board, other side (005-729)</figcaption>
+<figcaption markdown="span">HV control board, bottom side (005-729)</figcaption>
 
 </figure>
 
 ## DC-DC board
 
 005-466 Rev 4. It uses GND only. Its J1 plugs into DCDC1 on Board B. Squares are 5 mm.
-The other side (005-465) carries no parts.
+The bottom side (005-465) carries no parts.
 
 <figure markdown>
 
@@ -305,7 +305,7 @@ The other side (005-465) carries no parts.
 
 005-733 Rev 1. It joins two grounds: J1 with the parts beside it is on PGND, J2 and C25
 are on GND. U1 is the isolation barrier. J1 and J2 go to IGD_1 on Board A. Squares are
-5 mm. The other side (005-732) carries no parts.
+5 mm. The bottom side (005-732) carries no parts.
 
 !!! danger
 
@@ -343,7 +343,7 @@ are on GND. U1 is the isolation barrier. J1 and J2 go to IGD_1 on Board A. Squar
 
 ## Capacitor board
 
-006-082 Rev 1, seen from its solder side. The can of C306 is behind it, lying flat on
+006-082 Rev 1, seen from its bottom side. The can of C306 is behind it, lying flat on
 Board A. The board stands on edge, and its two tabs are soldered into slots next to RT1
 and RY1. J1 = plus, +400 V. J2 = minus, PGND. The board carries no other part on this
 side. The other side is covered by the can.
@@ -355,9 +355,9 @@ side. The other side is covered by the can.
 
 <figure markdown class="narrow">
 
-[![Capacitor board, solder side](../images/boards/capacitor.svg)](../images/boards/capacitor.svg)
+[![Capacitor board, bottom side](../images/boards/capacitor.svg)](../images/boards/capacitor.svg)
 
-<figcaption markdown="span">Capacitor board, solder side</figcaption>
+<figcaption markdown="span">Capacitor board, bottom side</figcaption>
 
 </figure>
 
@@ -374,7 +374,7 @@ side. The other side is covered by the can.
 
 <div class="part-map" markdown>
 
-[![Mains filter board, component side](../images/boards/filter.svg){ style="aspect-ratio:551.99/227.06" }](../images/boards/filter.svg)
+[![Mains filter board, top side](../images/boards/filter.svg){ style="aspect-ratio:551.99/227.06" }](../images/boards/filter.svg)
 
 <a id="f-cx1" class="part" style="left:3.82%;top:26.46%;width:12.27%;height:65.32%"></a>
 <a id="f-cx2" class="part" style="left:23.63%;top:10.33%;width:26.87%;height:29.69%"></a>
@@ -391,7 +391,7 @@ side. The other side is covered by the can.
 
 </div>
 
-<figcaption markdown="span">Mains filter board, component side</figcaption>
+<figcaption markdown="span">Mains filter board, top side</figcaption>
 
 </figure>
 
@@ -399,7 +399,7 @@ side. The other side is covered by the can.
 
 <div class="part-map" markdown>
 
-[![Mains filter board, solder side, turned over like a page of a book](../images/boards/filter-back.svg){ style="aspect-ratio:551.99/227.06" }](../images/boards/filter-back.svg)
+[![Mains filter board, bottom side, turned over like a page of a book](../images/boards/filter-back.svg){ style="aspect-ratio:551.99/227.06" }](../images/boards/filter-back.svg)
 
 <a id="f-cy1" class="part" style="left:55.43%;top:29.18%;width:8.13%;height:12.91%"></a>
 <a id="f-cy2" class="part" style="left:67.83%;top:21.95%;width:11.04%;height:26.85%"></a>
@@ -409,6 +409,6 @@ side. The other side is covered by the can.
 
 </div>
 
-<figcaption markdown="span">Mains filter board, solder side, turned over like a page of a book</figcaption>
+<figcaption markdown="span">Mains filter board, bottom side, turned over like a page of a book</figcaption>
 
 </figure>

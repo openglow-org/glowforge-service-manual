@@ -8,8 +8,8 @@ how it works, how to test it, and how to repair it.
 more for the laser tube. Any of these can kill, even after the power cord is
 unplugged. Service by trained, qualified professionals only.
 
-The manual is a draft. It was reverse engineered from the hardware. It is not
-guaranteed to be complete or accurate, and it comes without any warranty.
+The manual was reverse engineered from the hardware. It is not guaranteed to be
+complete or accurate, and it comes without any warranty.
 
 Built with [Zensical](https://zensical.org/) from `mkdocs.yml`, published by
 GitHub Pages.

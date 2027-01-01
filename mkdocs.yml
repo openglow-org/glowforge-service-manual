@@ -141,16 +141,17 @@ nav:
           - Supervisor (20 to 24): power-supply/schematic/supervisor.md
           - HV control, DC-DC (25 to 27): power-supply/schematic/small-boards.md
           - Mains filter (28): power-supply/schematic/mains-filter.md
-          - List of test points (29): power-supply/schematic/test-point-list.md
   - Hinge board:
       - hinge-board/index.md
       - Connectors: hinge-board/connectors.md
+      - Theory of operation: hinge-board/theory.md
       - Checks and fault finding: hinge-board/service.md
       - Board drawings: hinge-board/board-drawings.md
       - Schematic: hinge-board/schematic.md
   - Interconnect board:
       - interconnect-board/index.md
       - Connectors: interconnect-board/connectors.md
+      - Theory of operation: interconnect-board/theory.md
       - Checks and fault finding: interconnect-board/service.md
       - Test points: interconnect-board/test-points.md
       - Board drawings: interconnect-board/board-drawings.md
@@ -158,6 +159,7 @@ nav:
   - Main control board:
       - control-board/index.md
       - Connectors: control-board/connectors.md
+      - Theory of operation: control-board/theory.md
       - Checks and fault finding: control-board/service.md
       - Test points: control-board/test-points.md
       - Board drawings: control-board/board-drawings.md

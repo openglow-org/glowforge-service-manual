@@ -25,7 +25,7 @@ and 22 of the set are the picture and the list of the [test points](test-points.
 | [1](#sheet-1) | Cover: how the board connects |
 | [2](#sheet-2) | J1: ribbon cable to the power supply |
 | [3](#sheet-3) | Low-voltage regulators and supervisors |
-| [4](#sheet-4) | Processor supplies, clocks, reset and boot pins |
+| [4](#sheet-4) | Processor supplies, clocks, reset, boot |
 | [5](#sheet-5) | Memory chip U2 and address bus |
 | [6](#sheet-6) | Memory chip U3 |
 | [7](#sheet-7) | eMMC flash and microSD card |
@@ -39,7 +39,7 @@ and 22 of the set are the picture and the list of the [test points](test-points.
 | [15](#sheet-15) | J4: signals to the hinge board |
 | [16](#sheet-16) | Camera switch |
 | [17](#sheet-17) | Wi-Fi module |
-| [18](#sheet-18) | Speaker amplifier, button and interlock connectors |
+| [18](#sheet-18) | Speaker, button and interlock connectors |
 | [19](#sheet-19) | USB, serial console and JTAG |
 | [20](#sheet-20) | Ethernet header and other parts |
 
@@ -67,11 +67,11 @@ and 22 of the set are the picture and the list of the [test points](test-points.
 
 </figure>
 
-## Sheet 4: Processor supplies, clocks, reset and boot pins { #sheet-4 }
+## Sheet 4: Processor supplies, clocks, reset, boot { #sheet-4 }
 
 <figure markdown class="sheet">
 
-[![Sheet 4: Processor supplies, clocks, reset and boot pins](images/sheet-4.svg){ loading=lazy }](images/sheet-4.svg)
+[![Sheet 4: Processor supplies, clocks, reset, boot](images/sheet-4.svg){ loading=lazy }](images/sheet-4.svg)
 
 </figure>
 
@@ -179,11 +179,11 @@ and 22 of the set are the picture and the list of the [test points](test-points.
 
 </figure>
 
-## Sheet 18: Speaker amplifier, button and interlock connectors { #sheet-18 }
+## Sheet 18: Speaker, button and interlock connectors { #sheet-18 }
 
 <figure markdown class="sheet">
 
-[![Sheet 18: Speaker amplifier, button and interlock connectors](images/sheet-18.svg){ loading=lazy }](images/sheet-18.svg)
+[![Sheet 18: Speaker, button and interlock connectors](images/sheet-18.svg){ loading=lazy }](images/sheet-18.svg)
 
 </figure>
 

@@ -173,121 +173,121 @@ marking.
 
 | Part | Square | Value | What it does | Sheet |
 |---|---|---|---|---|
-| [CX1][interconnect-CX1] | D5 | 470µF 16V | Control board 12 V filter | [2](schematic.md#sheet-2) |
-| [CX2][interconnect-CX2] | D2 |  | Control board 12 V filter | [2](schematic.md#sheet-2) |
-| [CX3][interconnect-CX3] | D3 |  | Control board 12 V filter | [2](schematic.md#sheet-2) |
-| [CX4][interconnect-CX4] | B3 | 470µF 16V | Power supply 12 V | [2](schematic.md#sheet-2) |
-| [CX5][interconnect-CX5] | D5 |  | Head 12 V filter | [2](schematic.md#sheet-2) |
-| [CX6][interconnect-CX6] | E6 |  | Head 12 V filter | [2](schematic.md#sheet-2) |
-| [CX7][interconnect-CX7] | A4 |  | 6 V converter input | [2](schematic.md#sheet-2) |
-| [CX8][interconnect-CX8] | A4 |  | 6 V converter input | [2](schematic.md#sheet-2) |
-| [CX9][interconnect-CX9] | A4 |  | 6 V converter | [2](schematic.md#sheet-2) |
-| [CX10][interconnect-CX10] | C5 |  | 6 V converter, switch side | [2](schematic.md#sheet-2) |
-| [CX11][interconnect-CX11] | C4 | 470µF 16V | 6 V output | [2](schematic.md#sheet-2) |
-| [CX12][interconnect-CX12] | D6 |  | Head 6 V filter | [2](schematic.md#sheet-2) |
-| [CX13][interconnect-CX13] | E6 |  | Head 6 V filter | [2](schematic.md#sheet-2) |
-| [CX14][interconnect-CX14] | D6 |  | 3.3 V regulator input | [2](schematic.md#sheet-2) |
-| [CX15][interconnect-CX15] | D8 |  | 3.3 V output | [2](schematic.md#sheet-2) |
-| [CX16][interconnect-CX16] | D8 |  | Pump gate | [3](schematic.md#sheet-3) |
-| [CX17][interconnect-CX17] | B1 |  | Cooler gate | [3](schematic.md#sheet-3) |
-| [CX18][interconnect-CX18] | B2 |  | Power supply 12 V at J4 | [3](schematic.md#sheet-3) |
-| [CX20][interconnect-CX20] | A2 |  | Power supply 12 V at J1 | [3](schematic.md#sheet-3) |
-| [CX21][interconnect-CX21] | A7 |  | Coolant sensor A | [4](schematic.md#sheet-4) |
-| [CX22][interconnect-CX22] | A7 |  | Coolant sensor B | [4](schematic.md#sheet-4) |
-| [CX23][interconnect-CX23] | A6 |  | Cooler sensor | [4](schematic.md#sheet-4) |
-| [CX24][interconnect-CX24] | B1 |  | 3.3 V at U6 | [5](schematic.md#sheet-5) |
-| [CX25][interconnect-CX25] | C8 |  | Infrared port supply | [5](schematic.md#sheet-5) |
-| [CX26][interconnect-CX26] | C8 |  | Infrared port supply | [5](schematic.md#sheet-5) |
-| [CX27][interconnect-CX27] | C9 |  | Power supply 12 V at J3 | [3](schematic.md#sheet-3) |
-| [CX28][interconnect-CX28] | B1 |  | Power supply 12 V | [2](schematic.md#sheet-2) |
-| [CX29][interconnect-CX29] | B7 |  | Heater switch supply | [3](schematic.md#sheet-3) |
-| [CX30][interconnect-CX30] | A4 |  | 6 V converter input | [2](schematic.md#sheet-2) |
-| [CX31][interconnect-CX31] | D6 |  | 3.3 V regulator input | [2](schematic.md#sheet-2) |
-| [CX32][interconnect-CX32] | D7 |  | 3.3 V regulator input | [2](schematic.md#sheet-2) |
-| [CX33][interconnect-CX33] | D8 |  | 3.3 V output | [2](schematic.md#sheet-2) |
-| [CX34][interconnect-CX34] | D8 |  | 3.3 V output | [2](schematic.md#sheet-2) |
-| [CX35][interconnect-CX35] | D6 |  | Head 6 V filter | [2](schematic.md#sheet-2) |
-| [CX36][interconnect-CX36] | B6 |  | Heater enable | [3](schematic.md#sheet-3) |
-| [CX37][interconnect-CX37] | A7 |  | 3.3 V at U4 | [4](schematic.md#sheet-4) |
-| [CX38][interconnect-CX38] | A7 |  | 3.3 V at U4 | [4](schematic.md#sheet-4) |
-| [CX39][interconnect-CX39] | A7 |  | 3.3 V at U4 | [4](schematic.md#sheet-4) |
-| [CX40][interconnect-CX40] | C1 |  | 12 V at U8 | [5](schematic.md#sheet-5) |
-| [CX41][interconnect-CX41] | C1 |  | 12 V at U8 | [5](schematic.md#sheet-5) |
-| [CX42][interconnect-CX42] | D1 |  | 12 V at U8 | [5](schematic.md#sheet-5) |
-| [CX43][interconnect-CX43] | C1 |  | 3.3 V at U6 | [5](schematic.md#sheet-5) |
-| [DX1][interconnect-DX1] | D2 |  | Clamp for J5 lines | [1](schematic.md#sheet-1) |
-| [DX2][interconnect-DX2] | D2 |  | Clamp for J5 lines | [1](schematic.md#sheet-1) |
-| [DX3][interconnect-DX3] | D2 |  | Clamp for J5 lines | [1](schematic.md#sheet-1) |
-| [DX4][interconnect-DX4] | D1 |  | Clamp for J5 lines | [1](schematic.md#sheet-1) |
-| [DX5][interconnect-DX5] | B4 | 2ARL | 6 V converter | [2](schematic.md#sheet-2) |
-| [DX6][interconnect-DX6] | C9 | 2ARL | Pump, flyback | [3](schematic.md#sheet-3) |
-| [DX7][interconnect-DX7] | C8 |  | Pump output | [3](schematic.md#sheet-3) |
-| [DX8][interconnect-DX8] | B2 |  | Cooler output | [3](schematic.md#sheet-3) |
-| [DX9][interconnect-DX9] | B7 |  | Heater output | [3](schematic.md#sheet-3) |
-| [DX10][interconnect-DX10] | D8 |  | Pump gate | [3](schematic.md#sheet-3) |
-| [DX11][interconnect-DX11] | B2 |  | Cooler gate | [3](schematic.md#sheet-3) |
-| [DX12][interconnect-DX12] | B6 |  | Heater enable | [3](schematic.md#sheet-3) |
-| [FBX1][interconnect-FBX1] | D6 |  | Head 6 V filter | [2](schematic.md#sheet-2) |
-| [FBX2][interconnect-FBX2] | D5 |  | Head 12 V filter | [2](schematic.md#sheet-2) |
-| [FBX3][interconnect-FBX3] | D2 |  | Control board 12 V filter | [2](schematic.md#sheet-2) |
-| [J1][interconnect-J1] | A3 |  | Exhaust fan | [3](schematic.md#sheet-3) |
-| [J2][interconnect-J2] | E5 |  | Head cable | [1](schematic.md#sheet-1) |
-| [J3][interconnect-J3] | D9 |  | Coolant pump | [3](schematic.md#sheet-3) |
-| [J4][interconnect-J4] | A1 |  | Cooler (Pro models) | [3](schematic.md#sheet-3) |
-| [J5][interconnect-J5] | E2 |  | Main control board J2 | [1](schematic.md#sheet-1) |
-| [J6][interconnect-J6] | B9 |  | Left Y motor | [6](schematic.md#sheet-6) |
-| [J7][interconnect-J7] | C2 |  | Power supply Board A J3, 12 V | [2](schematic.md#sheet-2) |
-| [J8][interconnect-J8] | C6 |  | Main control board J3, motors | [6](schematic.md#sheet-6) |
-| [J9][interconnect-J9] | E8 |  | X motor | [6](schematic.md#sheet-6) |
-| [J10][interconnect-J10] | A5 |  | Cooler sensor (Pro models) | [4](schematic.md#sheet-4) |
-| [J11][interconnect-J11] | B8 |  | Coolant sensor board | [4](schematic.md#sheet-4) |
-| [LX1][interconnect-LX1] | B4 | 33µH | 6 V converter | [2](schematic.md#sheet-2) |
-| [Q1][interconnect-Q1] | D8 | BSC050N03LS | Coolant pump switch | [3](schematic.md#sheet-3) |
-| [Q3][interconnect-Q3] | A2 | BSC050N03LS | Cooler switch | [3](schematic.md#sheet-3) |
-| [RNX1][interconnect-RNX1] | D2 |  | Series resistors for J5 lines | [1](schematic.md#sheet-1) |
-| [RNX2][interconnect-RNX2] | D2 |  | Series resistors for J5 lines | [1](schematic.md#sheet-1) |
-| [RNX3][interconnect-RNX3] | D2 |  | Series resistors for J5 lines | [1](schematic.md#sheet-1) |
-| [RNX4][interconnect-RNX4] | D1 |  | Series resistors for J5 lines | [1](schematic.md#sheet-1) |
-| [RVX1][interconnect-RVX1] | C8 |  | Pump output | [3](schematic.md#sheet-3) |
-| [RVX2][interconnect-RVX2] | B2 |  | Cooler output | [3](schematic.md#sheet-3) |
-| [RVX3][interconnect-RVX3] | B7 |  | Heater output | [3](schematic.md#sheet-3) |
-| [RX1][interconnect-RX1] | A4 | 0.18Ω | 6 V converter | [2](schematic.md#sheet-2) |
-| [RX2][interconnect-RX2] | C5 | 1.00Ω | 6 V converter, switch side | [2](schematic.md#sheet-2) |
-| [RX3][interconnect-RX3] | A4 |  | Sets the 6 V | [2](schematic.md#sheet-2) |
-| [RX4][interconnect-RX4] | A4 |  | Sets the 6 V | [2](schematic.md#sheet-2) |
-| [RX5][interconnect-RX5] | D8 |  | Pump gate | [3](schematic.md#sheet-3) |
-| [RX6][interconnect-RX6] | D8 |  | Pump gate | [3](schematic.md#sheet-3) |
-| [RX8][interconnect-RX8] | B2 |  | Cooler gate | [3](schematic.md#sheet-3) |
-| [RX9][interconnect-RX9] | B1 |  | Cooler gate | [3](schematic.md#sheet-3) |
-| [RX11][interconnect-RX11] | B7 | 1.00Ω | Heater output | [3](schematic.md#sheet-3) |
-| [RX12][interconnect-RX12] | A7 |  | Coolant sensor A | [4](schematic.md#sheet-4) |
-| [RX13][interconnect-RX13] | A7 |  | Coolant sensor A | [4](schematic.md#sheet-4) |
-| [RX14][interconnect-RX14] | A7 |  | Coolant sensor A | [4](schematic.md#sheet-4) |
-| [RX15][interconnect-RX15] | A7 |  | Coolant sensor B | [4](schematic.md#sheet-4) |
-| [RX16][interconnect-RX16] | B7 |  | Coolant sensor B | [4](schematic.md#sheet-4) |
-| [RX17][interconnect-RX17] | B7 |  | Coolant sensor B | [4](schematic.md#sheet-4) |
-| [RX18][interconnect-RX18] | A6 |  | Cooler sensor | [4](schematic.md#sheet-4) |
-| [RX19][interconnect-RX19] | A6 |  | Cooler sensor | [4](schematic.md#sheet-4) |
-| [RX20][interconnect-RX20] | A6 |  | Cooler sensor | [4](schematic.md#sheet-4) |
-| [RX21][interconnect-RX21] | D1 |  | SDA to the head | [5](schematic.md#sheet-5) |
-| [RX22][interconnect-RX22] | D1 |  | SCL to the head | [5](schematic.md#sheet-5) |
-| [RX23][interconnect-RX23] | D1 |  | Pull-up, SDA, 12 V side | [5](schematic.md#sheet-5) |
-| [RX24][interconnect-RX24] | D1 |  | Pull-up, SCL, 12 V side | [5](schematic.md#sheet-5) |
-| [RX25][interconnect-RX25] | C1 |  | Pull-up, SDA, 3.3 V side | [5](schematic.md#sheet-5) |
-| [RX26][interconnect-RX26] | C1 |  | Pull-up, SCL, 3.3 V side | [5](schematic.md#sheet-5) |
-| [RX27][interconnect-RX27] | C8 | 30.1Ω | Infrared port supply | [5](schematic.md#sheet-5) |
-| [RX28][interconnect-RX28] | D8 | 30.1Ω | Infrared port supply | [5](schematic.md#sheet-5) |
-| [RX29][interconnect-RX29] | B7 |  | Heater switch supply | [3](schematic.md#sheet-3) |
-| [RX30][interconnect-RX30] | B6 |  | Heater enable | [3](schematic.md#sheet-3) |
-| [RX31][interconnect-RX31] | B6 |  | Heater enable | [3](schematic.md#sheet-3) |
-| [RX32][interconnect-RX32] | C1 |  | Pull-up, U6 pin 3 | [5](schematic.md#sheet-5) |
-| [RX33][interconnect-RX33] | C8 |  | Infrared port, TXD to ground | [5](schematic.md#sheet-5) |
-| [SW1][interconnect-SW1] | E9 |  | Pump by hand, not fitted | [3](schematic.md#sheet-3) |
-| [U1][interconnect-U1] | C8, bottom | TFBS4711 type | Infrared transceiver, bottom side | [5](schematic.md#sheet-5) |
-| [U2][interconnect-U2] | D3 | EMI8133 | Camera line filter and clamp | [1](schematic.md#sheet-1) |
-| [U3][interconnect-U3] | D7 | AZ1117E 3.3V | 3.3 V regulator | [2](schematic.md#sheet-2) |
-| [U4][interconnect-U4] | A6 | LMV324 | Temperature amplifiers | [4](schematic.md#sheet-4) |
-| [U5][interconnect-U5] | A5 | MC34063 (063EC) | 6 V converter | [2](schematic.md#sheet-2) |
-| [U6][interconnect-U6] | C1 | LM75B | Board temperature sensor | [5](schematic.md#sheet-5) |
-| [U8][interconnect-U8] | D1 | PCA9600 | I2C bus buffer | [5](schematic.md#sheet-5) |
-| [U12][interconnect-U12] | B7 | FDC6324L | Coolant heater switch | [3](schematic.md#sheet-3) |
+| [CX1][interconnect-CX1] | D5 | 470µF 16V | Control board 12 V filter | [3](schematic.md#sheet-3) |
+| [CX2][interconnect-CX2] | D2 |  | Control board 12 V filter | [3](schematic.md#sheet-3) |
+| [CX3][interconnect-CX3] | D3 |  | Control board 12 V filter | [3](schematic.md#sheet-3) |
+| [CX4][interconnect-CX4] | B3 | 470µF 16V | Power supply 12 V | [3](schematic.md#sheet-3) |
+| [CX5][interconnect-CX5] | D5 |  | Head 12 V filter | [3](schematic.md#sheet-3) |
+| [CX6][interconnect-CX6] | E6 |  | Head 12 V filter | [3](schematic.md#sheet-3) |
+| [CX7][interconnect-CX7] | A4 |  | 6 V converter input | [3](schematic.md#sheet-3) |
+| [CX8][interconnect-CX8] | A4 |  | 6 V converter input | [3](schematic.md#sheet-3) |
+| [CX9][interconnect-CX9] | A4 |  | 6 V converter | [3](schematic.md#sheet-3) |
+| [CX10][interconnect-CX10] | C5 |  | 6 V converter, switch side | [3](schematic.md#sheet-3) |
+| [CX11][interconnect-CX11] | C4 | 470µF 16V | 6 V output | [3](schematic.md#sheet-3) |
+| [CX12][interconnect-CX12] | D6 |  | Head 6 V filter | [3](schematic.md#sheet-3) |
+| [CX13][interconnect-CX13] | E6 |  | Head 6 V filter | [3](schematic.md#sheet-3) |
+| [CX14][interconnect-CX14] | D6 |  | 3.3 V regulator input | [3](schematic.md#sheet-3) |
+| [CX15][interconnect-CX15] | D8 |  | 3.3 V output | [3](schematic.md#sheet-3) |
+| [CX16][interconnect-CX16] | D8 |  | Pump gate | [4](schematic.md#sheet-4) |
+| [CX17][interconnect-CX17] | B1 |  | Cooler gate | [4](schematic.md#sheet-4) |
+| [CX18][interconnect-CX18] | B2 |  | Power supply 12 V at J4 | [4](schematic.md#sheet-4) |
+| [CX20][interconnect-CX20] | A2 |  | Power supply 12 V at J1 | [4](schematic.md#sheet-4) |
+| [CX21][interconnect-CX21] | A7 |  | Coolant sensor A | [5](schematic.md#sheet-5) |
+| [CX22][interconnect-CX22] | A7 |  | Coolant sensor B | [5](schematic.md#sheet-5) |
+| [CX23][interconnect-CX23] | A6 |  | Cooler sensor | [5](schematic.md#sheet-5) |
+| [CX24][interconnect-CX24] | B1 |  | 3.3 V at U6 | [6](schematic.md#sheet-6) |
+| [CX25][interconnect-CX25] | C8 |  | Infrared port supply | [6](schematic.md#sheet-6) |
+| [CX26][interconnect-CX26] | C8 |  | Infrared port supply | [6](schematic.md#sheet-6) |
+| [CX27][interconnect-CX27] | C9 |  | Power supply 12 V at J3 | [4](schematic.md#sheet-4) |
+| [CX28][interconnect-CX28] | B1 |  | Power supply 12 V | [3](schematic.md#sheet-3) |
+| [CX29][interconnect-CX29] | B7 |  | Heater switch supply | [4](schematic.md#sheet-4) |
+| [CX30][interconnect-CX30] | A4 |  | 6 V converter input | [3](schematic.md#sheet-3) |
+| [CX31][interconnect-CX31] | D6 |  | 3.3 V regulator input | [3](schematic.md#sheet-3) |
+| [CX32][interconnect-CX32] | D7 |  | 3.3 V regulator input | [3](schematic.md#sheet-3) |
+| [CX33][interconnect-CX33] | D8 |  | 3.3 V output | [3](schematic.md#sheet-3) |
+| [CX34][interconnect-CX34] | D8 |  | 3.3 V output | [3](schematic.md#sheet-3) |
+| [CX35][interconnect-CX35] | D6 |  | Head 6 V filter | [3](schematic.md#sheet-3) |
+| [CX36][interconnect-CX36] | B6 |  | Heater enable | [4](schematic.md#sheet-4) |
+| [CX37][interconnect-CX37] | A7 |  | 3.3 V at U4 | [5](schematic.md#sheet-5) |
+| [CX38][interconnect-CX38] | A7 |  | 3.3 V at U4 | [5](schematic.md#sheet-5) |
+| [CX39][interconnect-CX39] | A7 |  | 3.3 V at U4 | [5](schematic.md#sheet-5) |
+| [CX40][interconnect-CX40] | C1 |  | 12 V at U8 | [6](schematic.md#sheet-6) |
+| [CX41][interconnect-CX41] | C1 |  | 12 V at U8 | [6](schematic.md#sheet-6) |
+| [CX42][interconnect-CX42] | D1 |  | 12 V at U8 | [6](schematic.md#sheet-6) |
+| [CX43][interconnect-CX43] | C1 |  | 3.3 V at U6 | [6](schematic.md#sheet-6) |
+| [DX1][interconnect-DX1] | D2 |  | Clamp for J5 lines | [2](schematic.md#sheet-2) |
+| [DX2][interconnect-DX2] | D2 |  | Clamp for J5 lines | [2](schematic.md#sheet-2) |
+| [DX3][interconnect-DX3] | D2 |  | Clamp for J5 lines | [2](schematic.md#sheet-2) |
+| [DX4][interconnect-DX4] | D1 |  | Clamp for J5 lines | [2](schematic.md#sheet-2) |
+| [DX5][interconnect-DX5] | B4 | 2ARL | 6 V converter | [3](schematic.md#sheet-3) |
+| [DX6][interconnect-DX6] | C9 | 2ARL | Pump, flyback | [4](schematic.md#sheet-4) |
+| [DX7][interconnect-DX7] | C8 |  | Pump output | [4](schematic.md#sheet-4) |
+| [DX8][interconnect-DX8] | B2 |  | Cooler output | [4](schematic.md#sheet-4) |
+| [DX9][interconnect-DX9] | B7 |  | Heater output | [4](schematic.md#sheet-4) |
+| [DX10][interconnect-DX10] | D8 |  | Pump gate | [4](schematic.md#sheet-4) |
+| [DX11][interconnect-DX11] | B2 |  | Cooler gate | [4](schematic.md#sheet-4) |
+| [DX12][interconnect-DX12] | B6 |  | Heater enable | [4](schematic.md#sheet-4) |
+| [FBX1][interconnect-FBX1] | D6 |  | Head 6 V filter | [3](schematic.md#sheet-3) |
+| [FBX2][interconnect-FBX2] | D5 |  | Head 12 V filter | [3](schematic.md#sheet-3) |
+| [FBX3][interconnect-FBX3] | D2 |  | Control board 12 V filter | [3](schematic.md#sheet-3) |
+| [J1][interconnect-J1] | A3 |  | Exhaust fan | [4](schematic.md#sheet-4) |
+| [J2][interconnect-J2] | E5 |  | Head cable | [2](schematic.md#sheet-2) |
+| [J3][interconnect-J3] | D9 |  | Coolant pump | [4](schematic.md#sheet-4) |
+| [J4][interconnect-J4] | A1 |  | Cooler (Pro models) | [4](schematic.md#sheet-4) |
+| [J5][interconnect-J5] | E2 |  | Main control board J2 | [2](schematic.md#sheet-2) |
+| [J6][interconnect-J6] | B9 |  | Left Y motor | [7](schematic.md#sheet-7) |
+| [J7][interconnect-J7] | C2 |  | Power supply Board A J3, 12 V | [3](schematic.md#sheet-3) |
+| [J8][interconnect-J8] | C6 |  | Main control board J3, motors | [7](schematic.md#sheet-7) |
+| [J9][interconnect-J9] | E8 |  | X motor | [7](schematic.md#sheet-7) |
+| [J10][interconnect-J10] | A5 |  | Cooler sensor (Pro models) | [5](schematic.md#sheet-5) |
+| [J11][interconnect-J11] | B8 |  | Coolant sensor board | [5](schematic.md#sheet-5) |
+| [LX1][interconnect-LX1] | B4 | 33µH | 6 V converter | [3](schematic.md#sheet-3) |
+| [Q1][interconnect-Q1] | D8 | BSC050N03LS | Coolant pump switch | [4](schematic.md#sheet-4) |
+| [Q3][interconnect-Q3] | A2 | BSC050N03LS | Cooler switch | [4](schematic.md#sheet-4) |
+| [RNX1][interconnect-RNX1] | D2 |  | Series resistors for J5 lines | [2](schematic.md#sheet-2) |
+| [RNX2][interconnect-RNX2] | D2 |  | Series resistors for J5 lines | [2](schematic.md#sheet-2) |
+| [RNX3][interconnect-RNX3] | D2 |  | Series resistors for J5 lines | [2](schematic.md#sheet-2) |
+| [RNX4][interconnect-RNX4] | D1 |  | Series resistors for J5 lines | [2](schematic.md#sheet-2) |
+| [RVX1][interconnect-RVX1] | C8 |  | Pump output | [4](schematic.md#sheet-4) |
+| [RVX2][interconnect-RVX2] | B2 |  | Cooler output | [4](schematic.md#sheet-4) |
+| [RVX3][interconnect-RVX3] | B7 |  | Heater output | [4](schematic.md#sheet-4) |
+| [RX1][interconnect-RX1] | A4 | 0.18Ω | 6 V converter | [3](schematic.md#sheet-3) |
+| [RX2][interconnect-RX2] | C5 | 1.00Ω | 6 V converter, switch side | [3](schematic.md#sheet-3) |
+| [RX3][interconnect-RX3] | A4 |  | Sets the 6 V | [3](schematic.md#sheet-3) |
+| [RX4][interconnect-RX4] | A4 |  | Sets the 6 V | [3](schematic.md#sheet-3) |
+| [RX5][interconnect-RX5] | D8 |  | Pump gate | [4](schematic.md#sheet-4) |
+| [RX6][interconnect-RX6] | D8 |  | Pump gate | [4](schematic.md#sheet-4) |
+| [RX8][interconnect-RX8] | B2 |  | Cooler gate | [4](schematic.md#sheet-4) |
+| [RX9][interconnect-RX9] | B1 |  | Cooler gate | [4](schematic.md#sheet-4) |
+| [RX11][interconnect-RX11] | B7 | 1.00Ω | Heater output | [4](schematic.md#sheet-4) |
+| [RX12][interconnect-RX12] | A7 |  | Coolant sensor A | [5](schematic.md#sheet-5) |
+| [RX13][interconnect-RX13] | A7 |  | Coolant sensor A | [5](schematic.md#sheet-5) |
+| [RX14][interconnect-RX14] | A7 |  | Coolant sensor A | [5](schematic.md#sheet-5) |
+| [RX15][interconnect-RX15] | A7 |  | Coolant sensor B | [5](schematic.md#sheet-5) |
+| [RX16][interconnect-RX16] | B7 |  | Coolant sensor B | [5](schematic.md#sheet-5) |
+| [RX17][interconnect-RX17] | B7 |  | Coolant sensor B | [5](schematic.md#sheet-5) |
+| [RX18][interconnect-RX18] | A6 |  | Cooler sensor | [5](schematic.md#sheet-5) |
+| [RX19][interconnect-RX19] | A6 |  | Cooler sensor | [5](schematic.md#sheet-5) |
+| [RX20][interconnect-RX20] | A6 |  | Cooler sensor | [5](schematic.md#sheet-5) |
+| [RX21][interconnect-RX21] | D1 |  | SDA to the head | [6](schematic.md#sheet-6) |
+| [RX22][interconnect-RX22] | D1 |  | SCL to the head | [6](schematic.md#sheet-6) |
+| [RX23][interconnect-RX23] | D1 |  | Pull-up, SDA, 12 V side | [6](schematic.md#sheet-6) |
+| [RX24][interconnect-RX24] | D1 |  | Pull-up, SCL, 12 V side | [6](schematic.md#sheet-6) |
+| [RX25][interconnect-RX25] | C1 |  | Pull-up, SDA, 3.3 V side | [6](schematic.md#sheet-6) |
+| [RX26][interconnect-RX26] | C1 |  | Pull-up, SCL, 3.3 V side | [6](schematic.md#sheet-6) |
+| [RX27][interconnect-RX27] | C8 | 30.1Ω | Infrared port supply | [6](schematic.md#sheet-6) |
+| [RX28][interconnect-RX28] | D8 | 30.1Ω | Infrared port supply | [6](schematic.md#sheet-6) |
+| [RX29][interconnect-RX29] | B7 |  | Heater switch supply | [4](schematic.md#sheet-4) |
+| [RX30][interconnect-RX30] | B6 |  | Heater enable | [4](schematic.md#sheet-4) |
+| [RX31][interconnect-RX31] | B6 |  | Heater enable | [4](schematic.md#sheet-4) |
+| [RX32][interconnect-RX32] | C1 |  | Pull-up, U6 pin 3 | [6](schematic.md#sheet-6) |
+| [RX33][interconnect-RX33] | C8 |  | Infrared port, TXD to ground | [6](schematic.md#sheet-6) |
+| [SW1][interconnect-SW1] | E9 |  | Pump by hand, not fitted | [4](schematic.md#sheet-4) |
+| [U1][interconnect-U1] | C8, bottom | TFBS4711 type | Infrared transceiver, bottom side | [6](schematic.md#sheet-6) |
+| [U2][interconnect-U2] | D3 | EMI8133 | Camera line filter and clamp | [2](schematic.md#sheet-2) |
+| [U3][interconnect-U3] | D7 | AZ1117E 3.3V | 3.3 V regulator | [3](schematic.md#sheet-3) |
+| [U4][interconnect-U4] | A6 | LMV324 | Temperature amplifiers | [5](schematic.md#sheet-5) |
+| [U5][interconnect-U5] | A5 | MC34063 (063EC) | 6 V converter | [3](schematic.md#sheet-3) |
+| [U6][interconnect-U6] | C1 | LM75B | Board temperature sensor | [6](schematic.md#sheet-6) |
+| [U8][interconnect-U8] | D1 | PCA9600 | I2C bus buffer | [6](schematic.md#sheet-6) |
+| [U12][interconnect-U12] | B7 | FDC6324L | Coolant heater switch | [4](schematic.md#sheet-4) |

@@ -30,7 +30,7 @@ The pin numbers are printed in the pins on the
 
 ## J1: exhaust fan { #j1 }
 
-[J1][interconnect-J1], schematic sheet [3](schematic.md#sheet-3). Pin 1 is at the top.
+[J1][interconnect-J1], schematic sheet [4](schematic.md#sheet-4). Pin 1 is at the top.
 
 | Pin | Signal | What it is | Nominal |
 |---|---|---|---|
@@ -41,7 +41,7 @@ The pin numbers are printed in the pins on the
 
 ## J2: head cable { #j2 }
 
-[J2][interconnect-J2], schematic sheet [1](schematic.md#sheet-1). Pin 1 is at the bottom.
+[J2][interconnect-J2], schematic sheet [2](schematic.md#sheet-2). Pin 1 is at the bottom.
 
 | Pin | Signal | What it is | Nominal |
 |---|---|---|---|
@@ -68,7 +68,7 @@ The pin numbers are printed in the pins on the
 
 ## J3: coolant pump { #j3 }
 
-[J3][interconnect-J3], schematic sheet [3](schematic.md#sheet-3). Pin 1 is at the left.
+[J3][interconnect-J3], schematic sheet [4](schematic.md#sheet-4). Pin 1 is at the left.
 
 | Pin | Signal | What it is | Nominal |
 |---|---|---|---|
@@ -77,7 +77,7 @@ The pin numbers are printed in the pins on the
 
 ## J4: cooler, Pro models { #j4 }
 
-[J4][interconnect-J4], schematic sheet [3](schematic.md#sheet-3). Pin 1 is at the right.
+[J4][interconnect-J4], schematic sheet [4](schematic.md#sheet-4). Pin 1 is at the right.
 
 | Pin | Signal | What it is | Nominal |
 |---|---|---|---|
@@ -86,7 +86,7 @@ The pin numbers are printed in the pins on the
 
 ## J5: main control board { #j5 }
 
-[J5][interconnect-J5], schematic sheet [1](schematic.md#sheet-1). Pin 1 is at the bottom, pin 31 at the top. J2 on the main
+[J5][interconnect-J5], schematic sheet [2](schematic.md#sheet-2). Pin 1 is at the bottom, pin 31 at the top. J2 on the main
 control board counts the other way: J5 pin n is its pin 32 - n.
 
 | J5 | Control board J2 | Signal | What it is | Nominal |
@@ -125,7 +125,7 @@ control board counts the other way: J5 pin n is its pin 32 - n.
 
 ## J6: left Y motor { #j6 }
 
-[J6][interconnect-J6], schematic sheet [6](schematic.md#sheet-6). Pin 1 is at the right.
+[J6][interconnect-J6], schematic sheet [7](schematic.md#sheet-7). Pin 1 is at the right.
 
 | Pin | From | Signal |
 |---|---|---|
@@ -137,7 +137,7 @@ control board counts the other way: J5 pin n is its pin 32 - n.
 
 ## J7: 12 V from the power supply { #j7 }
 
-[J7][interconnect-J7], schematic sheet [2](schematic.md#sheet-2). The cable comes from [J3][A-J3] on Board A of the power
+[J7][interconnect-J7], schematic sheet [3](schematic.md#sheet-3). The cable comes from [J3][A-J3] on Board A of the power
 supply.
 
 | Pins | Place | Signal | Nominal |
@@ -147,7 +147,7 @@ supply.
 
 ## J8: motors, from the main control board { #j8 }
 
-[J8][interconnect-J8], schematic sheet [6](schematic.md#sheet-6). Pin 1 is at the bottom. The cable comes from J3 of the
+[J8][interconnect-J8], schematic sheet [7](schematic.md#sheet-7). Pin 1 is at the bottom. The cable comes from J3 of the
 main control board.
 
 | Pin | Signal | Goes to |
@@ -164,7 +164,7 @@ main control board.
 
 ## J9: X motor { #j9 }
 
-[J9][interconnect-J9], schematic sheet [6](schematic.md#sheet-6). Pin 1 is at the top.
+[J9][interconnect-J9], schematic sheet [7](schematic.md#sheet-7). Pin 1 is at the top.
 
 | Pin | From | Signal |
 |---|---|---|
@@ -176,11 +176,11 @@ main control board.
 
 ## J10: cooler sensor, Pro models { #j10 }
 
-[J10][interconnect-J10], schematic sheet [4](schematic.md#sheet-4). Two pins: one is the sensor input, the other is ground.
+[J10][interconnect-J10], schematic sheet [5](schematic.md#sheet-5). Two pins: one is the sensor input, the other is ground.
 
 ## J11: coolant sensor board { #j11 }
 
-[J11][interconnect-J11], schematic sheet [4](schematic.md#sheet-4). Pin 1 is at the left.
+[J11][interconnect-J11], schematic sheet [5](schematic.md#sheet-5). Pin 1 is at the left.
 
 | Pin | Signal | What it is | Nominal |
 |---|---|---|---|

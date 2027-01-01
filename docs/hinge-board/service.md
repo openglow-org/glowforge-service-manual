@@ -37,7 +37,7 @@ lid or on the main control board.
 
 Machine unplugged, both cables off the board. The good values follow from the
 [schematic](schematic.md). "Upper" and "lower" are meant with the lettering upright. The
-[drawing of the rails](board-drawings.md#supply-rails-and-returns) shows every point in
+[drawing of the rails](board-drawings.md#supply-rails) shows every point in
 color.
 
 | Check | From | To | Good | If not |

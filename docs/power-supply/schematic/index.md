@@ -7,7 +7,7 @@ description: "Schematic of the Glowforge power supply: Schematic"
 
 --8<-- "includes/supply-danger.md"
 
-The full circuit of the supply on 36 sheets: this cover sheet, seven block diagrams, 27 circuit sheets and the list of the test points.
+The full circuit of the supply on 35 sheets: this cover sheet, seven block diagrams and 27 circuit sheets. The page [Test points](../test-points.md) takes the place of sheets 29 to 33: it has the photos and the list.
 
 <span id="sheet-1"></span>
 
@@ -69,4 +69,3 @@ A click on a sheet opens it in full size. Every sheet prints on one US Letter pa
 | [26][sheet 26] | HV control: resonant half-bridge controller |
 | [27][sheet 27] | DC-DC board: 3.3 V and 5 V supplies |
 | [28][sheet 28] | Mains inlet and filter |
-| [29][sheet 29] | List of test points |

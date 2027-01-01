@@ -15,7 +15,7 @@ and 12 kV for the laser tube.
 
 [![Both boards of the supply from above, as they sit in the machine](images/boards/machine.svg)](images/boards/machine.svg)
 
-<figcaption markdown="span">Both boards from above, component sides up. Red: connected to the mains. Purple: floating with the half-bridges. Blue: output side, GND. The green numbers are the child boards.</figcaption>
+<figcaption markdown="span">Both boards from above, top sides up. Red: connected to the mains. Purple: floating with the half-bridges. Blue: output side, GND. The green numbers are the child boards.</figcaption>
 
 </figure>
 

@@ -13,7 +13,7 @@ description: Where the boards sit and what is on every connector pin
 
 [![Both boards of the supply from above, as they sit in the machine](images/boards/machine.svg)](images/boards/machine.svg)
 
-<figcaption markdown="span">Both boards from above, component sides up, as they sit in the machine. Green: child boards, standing on edge. Blue: GND. Red: PGND, connected to the mains. Purple: floating with the half-bridges. Detailed drawings of every board are in [Board drawings](board-drawings/index.md).</figcaption>
+<figcaption markdown="span">Both boards from above, top sides up, as they sit in the machine. Green: child boards, standing on edge. Blue: GND. Red: PGND, connected to the mains. Purple: floating with the half-bridges. Detailed drawings of every board are in [Board drawings](board-drawings/index.md).</figcaption>
 
 </figure>
 
