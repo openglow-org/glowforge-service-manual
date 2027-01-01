@@ -1,0 +1,529 @@
+/*
+ * openglow.css: the OpenGlow look on top of Zensical, shared with the
+ * ForgeFIRM documentation (docs.forgefirm.org).
+ *
+ * The color tokens are the ones the ForgeFIRM control panel uses (forgectrl,
+ * src/ui/theme.css), defined once for the light scheme and once more for
+ * the dark one; Zensical's own variables are pointed at the tokens, so the
+ * stock components follow the theme. Navy header with the starburst
+ * wordmark in both schemes, blue actions and links, laser red reserved for
+ * the active tab and danger notices, system fonts throughout.
+ */
+
+/* ---- Tokens --------------------------------------------------------- */
+:root,
+[data-md-color-scheme="default"] {
+  --og-navy: #2b2b5e;
+  --og-red: #e8262a;
+  --og-action: #0088cc;
+  --og-action-hover: #0077b3;
+  --og-ok: #3d854d;
+  --og-warn: #c7760a;
+  --og-dim: #767a82;
+  --og-bg: #f0f1f4;
+  --og-card: #ffffff;
+  --og-line: #dde0e6;
+  --og-line-soft: #eceef1;
+  --og-txt: #222222;
+  --og-placeholder: #a6aab2;
+  --og-title: var(--og-navy);
+  --og-nav-on: var(--og-navy);
+  --og-action-rgb: 0, 136, 204;
+}
+@media screen {
+  [data-md-color-scheme="slate"] {
+    --og-navy: #2b2b5e;
+    --og-red: #f05a5e;
+    --og-action: #2ea3e0;
+    --og-action-hover: #46b3ec;
+    --og-ok: #5fb374;
+    --og-warn: #e09a3a;
+    --og-dim: #9296a2;
+    --og-bg: #15161c;
+    --og-card: #1e2028;
+    --og-line: #32353f;
+    --og-line-soft: #2a2d36;
+    --og-txt: #d9dce3;
+    --og-placeholder: #6b6f7a;
+    --og-title: #b9bcd8;
+    --og-nav-on: #e6e8f5;
+    --og-action-rgb: 46, 163, 224;
+  }
+}
+
+/* ---- Zensical variables pointed at the tokens ----------------------- */
+/* The theme sets the font families on body, and the color-scheme attribute
+   is on body too. Thus each scheme block must repeat them, or dark mode
+   falls back to the theme's own stack and the header text changes size. */
+:root,
+body,
+[data-md-color-scheme="default"] {
+  --md-text-font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --md-code-font-family: ui-monospace, Consolas, "Cascadia Mono", monospace;
+  --md-primary-fg-color: var(--og-navy);
+  --md-primary-fg-color--light: #3d3d7a;
+  --md-primary-fg-color--dark: #1f1f48;
+  --md-primary-bg-color: #ffffff;
+  --md-primary-bg-color--light: rgba(255, 255, 255, 0.7);
+  --md-accent-fg-color: var(--og-action);
+  --md-accent-fg-color--transparent: rgba(var(--og-action-rgb), 0.1);
+  --md-accent-bg-color: #ffffff;
+  --md-accent-bg-color--light: rgba(255, 255, 255, 0.7);
+  --md-default-fg-color: var(--og-txt);
+  --md-default-fg-color--light: var(--og-dim);
+  --md-default-fg-color--lighter: var(--og-placeholder);
+  --md-default-fg-color--lightest: var(--og-line-soft);
+  --md-default-bg-color: var(--og-card);
+  --md-code-bg-color: var(--og-bg);
+  --md-code-bg-color--light: rgba(240, 241, 244, 0.7);
+  --md-code-bg-color--lighter: rgba(240, 241, 244, 0.3);
+  --md-typeset-a-color: var(--og-action);
+  --md-typeset-table-color: var(--og-line);
+  --md-typeset-table-color--light: var(--og-line-soft);
+  --md-footer-bg-color: var(--og-bg);
+}
+@media screen {
+  [data-md-color-scheme="slate"] {
+    --md-text-font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    --md-code-font-family: ui-monospace, Consolas, "Cascadia Mono", monospace;
+    --md-default-fg-color: var(--og-txt);
+    --md-default-fg-color--light: var(--og-dim);
+    --md-default-fg-color--lighter: var(--og-placeholder);
+    --md-default-fg-color--lightest: var(--og-line-soft);
+    --md-default-bg-color: var(--og-bg);
+    --md-default-bg-color--light: rgba(21, 22, 28, 0.85);
+    --md-default-bg-color--lighter: rgba(21, 22, 28, 0.5);
+    --md-default-bg-color--lightest: rgba(21, 22, 28, 0.2);
+    --md-code-fg-color: #cfd3da;
+    --md-code-bg-color: var(--og-card);
+    --md-code-bg-color--light: rgba(30, 32, 40, 0.9);
+    --md-code-bg-color--lighter: rgba(30, 32, 40, 0.5);
+    --md-accent-fg-color: var(--og-action);
+    --md-accent-fg-color--transparent: rgba(var(--og-action-rgb), 0.12);
+    --md-typeset-a-color: var(--og-action);
+    --md-typeset-table-color: var(--og-line);
+    --md-typeset-table-color--light: var(--og-line-soft);
+    --md-footer-bg-color: var(--og-card);
+  }
+}
+
+/* ---- Header: navy, wordmark, site name ------------------------------ */
+.md-header {
+  color: #ffffff;
+  background-color: var(--og-navy);
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
+}
+.md-header--shadow {
+  box-shadow: none;
+}
+.md-header__button.md-logo {
+  padding: 0.2rem 0.4rem;
+}
+.md-header__button.md-logo svg {
+  height: 1.8rem;
+  width: auto;
+  fill: none;
+}
+.md-header__button.md-logo:hover {
+  opacity: 1;
+}
+.md-header__title {
+  margin-left: 0;
+  padding-left: 0.7rem;
+  border-left: 1px solid rgba(255, 255, 255, 0.25);
+  font-size: 0.9rem;
+  letter-spacing: 0.015em;
+}
+.md-header__topic:first-child {
+  font-weight: 600;
+}
+.md-header__topic + .md-header__topic {
+  color: rgba(255, 255, 255, 0.85);
+  font-weight: 400;
+}
+.md-header .md-search__button {
+  color: rgba(255, 255, 255, 0.85);
+  background-color: rgba(255, 255, 255, 0.12);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+.md-header .md-search__button:focus,
+.md-header .md-search__button:hover {
+  color: #ffffff;
+  background-color: rgba(255, 255, 255, 0.2);
+  border-color: rgba(255, 255, 255, 0.4);
+}
+.md-header .md-search__button:before {
+  background-color: rgba(255, 255, 255, 0.85);
+}
+.md-header .md-search__button:after {
+  color: rgba(255, 255, 255, 0.75);
+  background: rgba(255, 255, 255, 0.12);
+}
+
+/* ---- Tabs: the panel's nav bar, red underline on the active tab ----- */
+.md-tabs {
+  color: var(--og-dim);
+  background-color: var(--og-card);
+  box-shadow: none;
+  border-bottom: 1px solid var(--og-line);
+}
+.md-header--lifted .md-tabs {
+  margin-bottom: 0;
+}
+.md-tabs__link {
+  opacity: 1;
+}
+.md-tabs__link:focus,
+.md-tabs__link:hover {
+  color: var(--og-nav-on);
+}
+.md-tabs__item--active {
+  font-weight: 600;
+  color: var(--og-nav-on);
+  border-bottom: 2px solid var(--og-red);
+}
+
+/* ---- Width ----------------------------------------------------------- */
+/* Drawings and tables need more room than text. The page is wider than the
+ * stock theme, and running text keeps a readable line. */
+.md-grid {
+  max-width: 76rem;
+}
+.md-typeset > p,
+.md-typeset > ul,
+.md-typeset > ol,
+.md-typeset > .admonition {
+  max-width: 44rem;
+}
+
+/* ---- Body ----------------------------------------------------------- */
+.md-typeset h1,
+.md-typeset h2,
+.md-typeset h3 {
+  color: var(--og-title);
+}
+@media screen {
+  [data-md-color-scheme="slate"] .md-typeset h1,
+  [data-md-color-scheme="slate"] .md-typeset h2,
+  [data-md-color-scheme="slate"] .md-typeset h3 {
+    color: var(--og-title);
+  }
+}
+.md-typeset a:focus,
+.md-typeset a:hover {
+  color: var(--og-action-hover);
+}
+.md-typeset pre > code {
+  border: 1px solid var(--og-line);
+}
+.md-typeset table:not([class]) th {
+  color: var(--og-title);
+  background-color: var(--og-line-soft);
+}
+/* The theme gives every column 5rem. A first column of numbers needs less. */
+.md-typeset table:not([class]) th:first-child {
+  min-width: 0;
+}
+/* The first column of a table holds names: variables, files, tools. A name
+   that breaks across lines is hard to read, so code there never wraps. */
+.md-typeset table:not([class]) th:first-child code,
+.md-typeset table:not([class]) td:first-child code {
+  white-space: nowrap;
+  word-break: normal;
+}
+.md-typeset kbd {
+  border-color: var(--og-line);
+}
+
+/* ---- Admonitions: the panel's notice colors ------------------------- */
+.md-typeset .admonition,
+.md-typeset details {
+  border-left: 3px solid var(--og-navy);
+  border-radius: 0.2rem 0.4rem 0.4rem 0.2rem;
+  background-color: rgba(43, 43, 94, 0.06);
+}
+.md-typeset .admonition-title:before,
+.md-typeset summary:before {
+  background-color: var(--og-navy);
+}
+@media screen {
+  [data-md-color-scheme="slate"] .md-typeset .admonition,
+  [data-md-color-scheme="slate"] .md-typeset details {
+    border-left-color: var(--og-title);
+    background-color: rgba(185, 188, 216, 0.08);
+  }
+  [data-md-color-scheme="slate"] .md-typeset .admonition-title:before,
+  [data-md-color-scheme="slate"] .md-typeset summary:before {
+    background-color: var(--og-title);
+  }
+}
+.md-typeset .admonition.abstract,
+.md-typeset details.abstract,
+.md-typeset .admonition.info,
+.md-typeset details.info {
+  border-left-color: var(--og-action);
+  background-color: rgba(var(--og-action-rgb), 0.08);
+}
+.md-typeset .abstract > .admonition-title:before,
+.md-typeset .abstract > summary:before,
+.md-typeset .info > .admonition-title:before,
+.md-typeset .info > summary:before {
+  background-color: var(--og-action);
+}
+.md-typeset .admonition.tip,
+.md-typeset details.tip,
+.md-typeset .admonition.success,
+.md-typeset details.success {
+  border-left-color: var(--og-ok);
+  background-color: rgba(61, 133, 77, 0.09);
+}
+.md-typeset .tip > .admonition-title:before,
+.md-typeset .tip > summary:before,
+.md-typeset .success > .admonition-title:before,
+.md-typeset .success > summary:before {
+  background-color: var(--og-ok);
+}
+.md-typeset .admonition.warning,
+.md-typeset details.warning {
+  border-left-color: var(--og-warn);
+  background-color: rgba(199, 118, 10, 0.1);
+}
+.md-typeset .warning > .admonition-title:before,
+.md-typeset .warning > summary:before {
+  background-color: var(--og-warn);
+}
+.md-typeset .admonition.danger,
+.md-typeset details.danger,
+.md-typeset .admonition.failure,
+.md-typeset details.failure {
+  border-left-color: var(--og-red);
+  background-color: rgba(232, 38, 42, 0.08);
+}
+.md-typeset .danger > .admonition-title:before,
+.md-typeset .danger > summary:before,
+.md-typeset .failure > .admonition-title:before,
+.md-typeset .failure > summary:before {
+  background-color: var(--og-red);
+}
+
+/* ---- Drawings ------------------------------------------------------- */
+/* Schematic sheets, board drawings and hookup pictures are SVG with a white
+ * page. They sit on a white card in both schemes, and a click opens the file
+ * in full size. On a phone a schematic keeps a legible width and scrolls
+ * sideways, the way a wide table does. */
+.md-typeset figure {
+  width: 100%;
+  margin: 1em 0;
+}
+.md-typeset figure img,
+.md-typeset .photo img {
+  display: block;
+  box-sizing: border-box;
+  width: 100%;
+  height: auto;
+  border: 1px solid var(--og-line);
+  border-radius: 0.2rem;
+  background-color: #ffffff;
+}
+.md-typeset figure p {
+  margin: 0;
+}
+/* The place of a sheet is kept while it loads, so that a link to a sheet
+ * further down lands on it. */
+.md-typeset figure.sheet img {
+  aspect-ratio: 1056 / 816;
+}
+.md-typeset figure.narrow {
+  max-width: 24rem;
+  margin-left: 0;
+}
+/* A photo that shows where something is. It fits the width of a phone. */
+.md-typeset figure.photo-place {
+  max-width: 32rem;
+  margin-left: 0;
+}
+.md-typeset figure.small {
+  max-width: 28rem;
+  margin-left: auto;
+  margin-right: auto;
+}
+.md-typeset figcaption {
+  max-width: none;
+  margin: 0.5em 0 1.2em;
+  color: var(--og-dim);
+  font-size: 0.68rem;
+  font-style: normal;
+  text-align: left;
+}
+@media screen and (max-width: 44.9375em) {
+  .md-typeset figure {
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+  .md-typeset figure:not(.narrow):not(.small):not(.photo-place) img,
+  .md-typeset figure .part-map {
+    min-width: 34rem;
+  }
+  .md-typeset figure.sheet img {
+    min-width: 46rem;
+  }
+}
+
+/* ---- Test points ----------------------------------------------------- */
+/* A photo carries one empty anchor for each point, placed in percent of the
+ * picture. The link [A2] targets the anchor, and the ring shows the place. */
+.md-typeset .photo {
+  position: relative;
+  margin: 1em 0;
+  line-height: 0;
+}
+.md-typeset .photo .pt {
+  position: absolute;
+  width: 0;
+  height: 0;
+  pointer-events: none;
+  scroll-margin-top: 45vh;
+}
+.md-typeset .photo .pt:target::after {
+  content: "";
+  position: absolute;
+  left: -1.3rem;
+  top: -1.3rem;
+  width: 2.6rem;
+  height: 2.6rem;
+  box-sizing: border-box;
+  border: 0.2rem solid #ffe100;
+  border-radius: 50%;
+  box-shadow: 0 0 0 0.1rem #000000, inset 0 0 0 0.1rem #000000;
+  animation: og-ring 0.7s ease-out 3;
+}
+@keyframes og-ring {
+  from { transform: scale(2.4); opacity: 0.2; }
+  to { transform: scale(1); opacity: 1; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .md-typeset .photo .pt:target::after,
+  .md-typeset .part-map .part:target::after { animation: none; }
+}
+/* A board drawing carries one empty anchor for each part, as large as the part.
+ * The link [Q10][A-Q10] targets it, and the frame shows the part. */
+.md-typeset .part-map {
+  position: relative;
+}
+.md-typeset .part-map .part {
+  position: absolute;
+  pointer-events: none;
+  scroll-margin: 40vh 4rem;
+}
+.md-typeset .part-map .part:target::after {
+  content: "";
+  position: absolute;
+  inset: -0.55rem;
+  box-sizing: border-box;
+  border: 0.2rem solid #ffe100;
+  border-radius: 0.5rem;
+  box-shadow: 0 0 0 0.1rem #000000, inset 0 0 0 0.1rem #000000;
+  animation: og-ring 0.7s ease-out 3;
+}
+/* The color of the reference of a point: the same four as on the photos. */
+.md-typeset .ref {
+  display: inline-block;
+  padding: 0 0.35em;
+  border-radius: 0.15rem;
+  color: #ffffff;
+  font-weight: 700;
+  white-space: nowrap;
+}
+.md-typeset .ref-p { background-color: #c41e1e; }
+.md-typeset .ref-h { background-color: #7e28a0; }
+.md-typeset .ref-g { background-color: #1454be; }
+.md-typeset .ref-l { background-color: #a85a00; }
+/* The line of a table that a link points to, such as [M18]. */
+.md-typeset td :target {
+  scroll-margin-top: 30vh;
+}
+.md-typeset tr:has(:target) {
+  background-color: rgba(var(--og-action-rgb), 0.16);
+}
+
+/* ---- Color keys ------------------------------------------------------ */
+.md-typeset .sw {
+  display: inline-block;
+  width: 1.1em;
+  height: 1.1em;
+  border: 1px solid #3b4252;
+  border-radius: 0.1rem;
+  background-color: var(--c);
+  vertical-align: -0.2em;
+}
+.md-typeset .brown {
+  color: #6a4a12;
+  font-weight: 700;
+}
+@media screen {
+  [data-md-color-scheme="slate"] .md-typeset .brown {
+    color: #d3a85a;
+  }
+}
+
+/* ---- Screen of the test controller ----------------------------------- */
+.md-typeset pre > code {
+  line-height: 1.25;
+}
+
+/* ---- Print: sheets one to a page ------------------------------------- */
+@media print {
+  .md-typeset figure.sheet {
+    break-inside: avoid;
+  }
+}
+
+/* ---- Footer --------------------------------------------------------- */
+.md-footer {
+  border-top: 1px solid var(--og-line);
+}
+.md-footer-meta {
+  background-color: var(--md-footer-bg-color);
+}
+.md-copyright {
+  color: var(--og-dim);
+}
+.md-copyright__highlight {
+  color: var(--og-txt);
+}
+
+/* ---- Phones ---------------------------------------------------------- */
+/* A wide table scrolls sideways. Its columns with text get room, so that the
+ * rows stay low, and the name of the site fits beside the buttons. */
+@media screen and (max-width: 44.9375em) {
+  .md-typeset table:not([class]):has(th:nth-child(5)) th:nth-child(2) {
+    min-width: 7rem;
+  }
+  .md-typeset table:not([class]):has(th:nth-child(6)) th:nth-last-child(-n+2) {
+    min-width: 10rem;
+  }
+}
+/* Without the room for one line, the name of the site takes two. */
+@media screen and (max-width: 76.1875em) {
+  .md-header__title {
+    font-size: 0.78rem;
+  }
+  .md-header__topic {
+    display: flex;
+    align-items: center;
+    height: 100%;
+  }
+  .md-header__topic .md-ellipsis {
+    line-height: 1.25;
+    white-space: normal;
+    text-wrap: balance;
+  }
+}
+@media screen and (max-width: 29.9375em) {
+  .md-header__title {
+    padding-left: 0.5rem;
+    font-size: 0.62rem;
+    letter-spacing: 0;
+  }
+}

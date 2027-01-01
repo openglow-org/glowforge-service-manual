@@ -1,0 +1,167 @@
+# OpenGlow service manual. Built by Zensical, which reads this file directly;
+# mkdocs-material can build the same site from it unchanged.
+
+site_name: OpenGlow Service Manual for Glowforge Basic/Plus/Pro Lasers
+site_description: Hardware service manual for Glowforge Basic, Plus and Pro lasers
+site_url: https://docs.openglow.org/
+repo_url: https://github.com/openglow-org/glowforge-service-manual
+repo_name: openglow-org/glowforge-service-manual
+edit_uri: edit/main/docs/
+copyright: >-
+  Copyright 2026 514 LLC d/b/a OpenGlow and <a href="/contribute/contributors/">contributors</a> •
+  An <a href="https://community.openglow.org">OpenGlow</a> project •
+  Text, drawings and photos licensed <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a><br>
+  Reverse engineered, no warranty, use at your own risk •
+  Glowforge is a trademark of Glowforge, Inc. •
+  Not affiliated with or endorsed by Glowforge, Inc.
+
+strict: true
+
+theme:
+  name: material
+  custom_dir: overrides
+  language: en
+  favicon: assets/images/favicon.png
+  font: false
+  features:
+    - navigation.tabs
+    - navigation.tabs.sticky
+    - navigation.sections
+    - navigation.indexes
+    - navigation.top
+    - navigation.footer
+    - search.suggest
+    - search.highlight
+    - content.action.edit
+    - content.code.copy
+    - toc.follow
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/weather-night
+        name: Switch to dark mode
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/weather-sunny
+        name: Switch to light mode
+  icon:
+    repo: fontawesome/brands/github
+
+markdown_extensions:
+  - abbr
+  - admonition
+  - attr_list
+  - def_list
+  - footnotes
+  - md_in_html
+  - sane_lists
+  - tables
+  - toc:
+      permalink: true
+  - pymdownx.details
+  - pymdownx.snippets:
+      base_path: [.]
+      auto_append:
+        - includes/abbreviations.md
+        - includes/links.md
+        - includes/links-control.md
+        - includes/links-interconnect.md
+        - includes/links-hinge.md
+      check_paths: true
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.inlinehilite
+  - pymdownx.keys
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+  - pymdownx.caret
+  - pymdownx.tilde
+
+plugins:
+  - search
+
+extra_css:
+  - assets/stylesheets/openglow.css
+
+extra:
+  social:
+    - icon: fontawesome/brands/github
+      link: https://github.com/openglow-org
+      name: OpenGlow on GitHub
+    - icon: fontawesome/solid/comments
+      link: https://community.openglow.org
+      name: Community forum
+
+nav:
+  - Home: index.md
+  - Safety: safety.md
+  - Power supply:
+      - power-supply/index.md
+      - Hazards and discharging: power-supply/safety.md
+      - Boards and connectors: power-supply/boards-and-connectors.md
+      - Theory of operation:
+          - power-supply/theory/index.md
+          - AC input and 400 V stage: power-supply/theory/ac-input.md
+          - Standby supply: power-supply/theory/standby.md
+          - 12 V supply: power-supply/theory/12v.md
+          - 40 V and 60 V supply: power-supply/theory/40v-60v.md
+          - Supervisor: power-supply/theory/supervisor.md
+          - HV drive and tube current: power-supply/theory/hv-drive.md
+          - Start, stop and protection: power-supply/theory/start-and-stop.md
+      - Service:
+          - Test equipment and hookups: power-supply/test-equipment.md
+          - Test controller: power-supply/test-controller.md
+          - Removing and refitting: power-supply/removing-boards.md
+          - Nominal voltages: power-supply/voltages.md
+          - Performance test: power-supply/performance-test.md
+          - Fault finding: power-supply/fault-finding.md
+          - Adjustments: power-supply/adjustments.md
+          - Main parts: power-supply/main-parts.md
+      - Test points: power-supply/test-points.md
+      - Part finder: power-supply/part-finder.md
+      - Board drawings:
+          - power-supply/board-drawings/index.md
+          - Board A: power-supply/board-drawings/board-a.md
+          - Board B: power-supply/board-drawings/board-b.md
+          - Small boards: power-supply/board-drawings/small-boards.md
+      - Schematic:
+          - power-supply/schematic/index.md
+          - Block diagrams (1A to 1G): power-supply/schematic/block-diagrams.md
+          - Board A, isolator (2 to 10): power-supply/schematic/board-a.md
+          - Board B (11 to 19): power-supply/schematic/board-b.md
+          - Supervisor (20 to 24): power-supply/schematic/supervisor.md
+          - HV control, DC-DC (25 to 27): power-supply/schematic/small-boards.md
+          - Mains filter (28): power-supply/schematic/mains-filter.md
+          - List of test points (29): power-supply/schematic/test-point-list.md
+  - Hinge board:
+      - hinge-board/index.md
+      - Connectors: hinge-board/connectors.md
+      - Checks and fault finding: hinge-board/service.md
+      - Board drawings: hinge-board/board-drawings.md
+      - Schematic: hinge-board/schematic.md
+  - Interconnect board:
+      - interconnect-board/index.md
+      - Connectors: interconnect-board/connectors.md
+      - Checks and fault finding: interconnect-board/service.md
+      - Test points: interconnect-board/test-points.md
+      - Board drawings: interconnect-board/board-drawings.md
+      - Schematic: interconnect-board/schematic.md
+  - Main control board:
+      - control-board/index.md
+      - Connectors: control-board/connectors.md
+      - Checks and fault finding: control-board/service.md
+      - Test points: control-board/test-points.md
+      - Board drawings: control-board/board-drawings.md
+      - Schematic: control-board/schematic.md
+  - Contribute:
+      - contribute/index.md
+      - Contributors and credits: contribute/contributors.md
