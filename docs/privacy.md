@@ -31,8 +31,9 @@ When Google Analytics runs, your browser sends this data to Google:
 - Your IP address. Google uses it to estimate your approximate location.
 
 Google Analytics sets two cookies in your browser, `_ga` and `_ga_KKNCK3KYZ4`.
-They let Google tell a return visit from a new visit, and they expire after two
-years. The site has no accounts, so we cannot connect this data to a name.
+They let Google tell a return visit from a new visit, and they expire two years
+after your last visit at the latest. The site has no accounts, so we cannot
+connect this data to a name.
 
 Google processes this data under its own terms. Read
 [Google's privacy policy](https://policies.google.com/privacy) and
