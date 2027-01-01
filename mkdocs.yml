@@ -13,7 +13,9 @@ copyright: >-
   Text, drawings and photos licensed <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a><br>
   Reverse engineered, no warranty, use at your own risk •
   Glowforge is a trademark of Glowforge, Inc. •
-  Not affiliated with or endorsed by Glowforge, Inc.
+  Not affiliated with or endorsed by Glowforge, Inc.<br>
+  <a href="/privacy/">Privacy policy</a> •
+  <a href="#__consent">Cookie settings</a>
 
 strict: true
 
@@ -101,6 +103,23 @@ extra:
     - icon: fontawesome/solid/comments
       link: https://community.openglow.org
       name: Community forum
+  # Google Tag Manager loads only after a visitor accepts Google Analytics in
+  # the consent banner; the footer's Cookie settings link reopens the banner.
+  # docs/privacy.md names what the container loads: keep the two in step.
+  analytics:
+    provider: gtm
+    property: GTM-N6RBDZS9
+  consent:
+    title: Cookie consent
+    description: >-
+      This site uses Google Analytics cookies to see which pages people read,
+      so we can improve the manual. You can change your choice at any time with
+      Cookie settings at the bottom of the page. The
+      <a href="/privacy/">privacy policy</a> has the details.
+    actions:
+      - accept
+      - reject
+      - manage
 
 nav:
   - Home: index.md
