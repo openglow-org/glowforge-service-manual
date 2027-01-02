@@ -50,10 +50,10 @@ Clipping a scope to the wrong one shorts the supply through the scope. The pictu
 
 ### C306, the 400 V capacitor
 
-C306 (470 µF) stores 38 J at 400 V. That is enough to kill. **Nothing in the supply empties it quickly.**
+C306 (470 µF) stores 38 J at 400 V. That is enough to kill. **No part of the supply is made to empty it.**
 
-- While the standby supply still runs, it draws the bus down after switch-off.
-- Below that, or when the standby supply is dead, only the voltage dividers are left (about 3 MΩ together). From 400 V to 50 V they need **about 50 minutes** (calculated).
+- On a working supply, the standby supply draws the bus down after switch-off: from 400 V to 10 V in about 20 seconds (measured). **Do not count on it: measure.**
+- When the standby supply is dead, only the voltage dividers are left (about 3 MΩ together). From 400 V to 50 V they need **about 50 minutes** (calculated).
 
 **A supply that is dead is therefore more dangerous than one that works.**
 

@@ -78,7 +78,7 @@ Unplugged, [C306][A-C306] discharged and measured below 10 V. Diode test, red le
 |   | Check | Good | If not |
 |---|---|---|---|
 | 1 | AC at [J9][A-J9] and [J10][A-J10] ([M16]) | Line voltage | Cord, outlet, power switch, [FX1][F-FX1] ([Fuse FX1 is open](#fuse-fx1-is-open)), chokes on the filter board |
-| 2 | VRECT ([M17]) | About 170 V | [BR1][A-BR1] or its joints |
+| 2 | VRECT ([M17]) | 140 to 170 V on a DC meter | [BR1][A-BR1] or its joints |
 | 3 | BULK_400V ([M18]) | 170 V or more | [RT1][A-RT1] open: with the relay off it is the only way to [C306][A-C306]. Then [D301][A-D301], [D302][A-D302], [L4][A-L4] |
 | 4 | VCC_PRI ([M19]) and +12V_STBY ([M1]) | Both there and steady | Both missing: [U1][B-U1], [R57][B-R57], [D19][B-D19], [C14][B-C14], [T2][B-T2]. **Both pulse:** an output is overloaded or the feedback is wrong, go to 5 |
 | 5 | Pull the DC-DC board and measure +12V_STBY again | 12.1 V | Now good: DC-DC board. Still pulsing: [D17][B-D17], [CX2][B-CX2], [D15][B-D15], [C10][B-C10], a short on the HV control board or the supervisor |
@@ -135,9 +135,9 @@ A fault that the supervisor sees is latched. Take 12V_EN low and high again afte
 | 4 | SHDN_A ([M23]) | Near 0 V while it tries | Above 5 V: [UX3][S-UX3], [QX2][S-QX2], [RX10][S-RX10] on the supervisor, cable [J5][B-J5] to [J506][A-J506] pin 6 |
 | 5 | VREF_A ([M22]) | 5.0 V | [R65][A-R65], [U502][A-U502], or a short on VREF_A (isolator board, [U11][A-U11]) |
 | 6 | Buck A COMP ([A19]) and gate drive ([A16]) | COMP above about 1.5 V, pulses | COMP held low: [Q603][A-Q603], [Q601][A-Q601], [C603][A-C603], [U602][A-U602]. COMP good and no pulses: [R7][A-R7], [C548][A-C548], [C549][A-C549], [U502][A-U502] |
-| 7 | BULK_400V to HB_NEG_A ([M25]) | Rises when the supply starts | Pulses at [A16] but no voltage: [Q10][A-Q10], [R4][A-R4], [D501][A-D501], [L3][A-L3] |
+| 7 | BULK_400V to HB_NEG_A ([M25]) | Rises to about 320 V when the supply starts | Pulses at [A16] but no voltage: [Q10][A-Q10], [R4][A-R4], [D501][A-D501], [L3][A-L3] |
 | 8 | HB_HO and HB_LO ([A25], [A26]) | Square waves in opposite phase | [U6][A-U6], [R6][A-R6], [C33][A-C33], or [Q13][A-Q13] holding pin 3 low |
-| 9 | HB_MID ([A23]) and the gates ([A22], [A24]) | Square wave | One half missing: [Q8][A-Q8] or [Q9][A-Q9], [T3][A-T3], [D4][A-D4] to [D10][A-D10], [Q17][A-Q17], [Q18][A-Q18], [C36][A-C36] |
+| 9 | HB_MID ([A23]) and the gates ([A22], [A24]) | HB_MID: square wave. Gates: as in [these pictures](theory/12v.md#gate-pulses-on-the-scope) | One half missing: [Q8][A-Q8] or [Q9][A-Q9], [T3][A-T3], [D4][A-D4] to [D10][A-D10], [Q17][A-Q17], [Q18][A-Q18], [C36][A-C36] |
 | 10 | Output side: [Q3][A-Q3] to [Q6][A-Q6], [L5][A-L5], capacitors, isolator board | No short, gates driven ([A29], [A31]) | A shorted transistor there looks like an overload to the buck stage |
 
 ## No 40 V and no 60 V
@@ -147,9 +147,9 @@ A fault that the supervisor sees is latched. Take 12V_EN low and high again afte
 | 1 | 40V_EN at Board B [J3][B-J3] pin 24, with 12 V already on | About 3.3 V | Control board, ribbon |
 | 2 | SHDN_B ([M23]) | Near 0 V | Above 5 V: [U9][S-U9], [DX1][S-DX1], [QX1][S-QX1], [RX6][S-RX6], [U1][S-U1] on the supervisor. Also PGO ([B34]): when it is high, it keeps Board B off |
 | 3 | VREF_B ([M22]) | 5.0 V | [R64][B-R64], [U6][B-U6] on Board B, a short on VREF_B |
-| 4 | BULK_400V to HB_NEG_B ([M26]) | Rises when the supply starts | Buck stage: [Q1][B-Q1], [D18][B-D18], [L1][B-L1], [R69][B-R69], [U6][B-U6], COMP held low by [Q8][B-Q8] or [Q9][B-Q9], [U5][B-U5] |
+| 4 | BULK_400V to HB_NEG_B ([M26]) | Rises to about 200 V when the supply starts, 340 V with HV on | Buck stage: [Q1][B-Q1], [D18][B-D18], [L1][B-L1], [R69][B-R69], [U6][B-U6], COMP held low by [Q8][B-Q8] or [Q9][B-Q9], [U5][B-U5] |
 | 5 | HB_B_HO and HB_B_LO ([B15], [B16]) | Square waves | [U7][S-U7], [U2][S-U2], [Q3][S-Q3] on the supervisor |
-| 6 | HB_SW_B ([B14]) and the gates ([B11], [B13]) | Square wave | [Q2][B-Q2], [Q3][B-Q3], [T3][B-T3], [D20][B-D20] to [D27][B-D27], [Q11][B-Q11], [Q12][B-Q12], [C38][B-C38] |
+| 6 | HB_SW_B ([B14]) and the gates ([B11], [B13]) | HB_SW_B: square wave. Gates: as in [these pictures](theory/40v-60v.md#gate-pulses-on-the-scope) | [Q2][B-Q2], [Q3][B-Q3], [T3][B-T3], [D20][B-D20] to [D27][B-D27], [Q11][B-Q11], [Q12][B-Q12], [C38][B-C38] |
 | 7 | Load on +60V: diode test [B25] to [B30] and [B30] to [B24] | No short | [Q5][B-Q5] or [Q6][B-Q6] shorted. Both rails then stay down |
 | 8 | [D1][B-D1], [D2][B-D2], [C2][B-C2] to [C5][B-C5] | No short | Replace. Check the snubbers [R80][B-R80], [R81][B-R81] with [C51][B-C51], [C52][B-C52] |
 | 9 | +40V good at [DX1][B-DX1] or [J6][B-J6] pin 1, but not at [ribbon pin 25][ribbon 25] |   | Shunt [R54][B-R54], [R55][B-R55], connector [J3][B-J3] |

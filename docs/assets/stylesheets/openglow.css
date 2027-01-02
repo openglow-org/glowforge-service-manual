@@ -348,6 +348,17 @@ body,
   margin-left: auto;
   margin-right: auto;
 }
+/* Scope pictures: side by side on a wide screen, one below the other on a
+ * phone. */
+.md-typeset .waves {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(15rem, 100%), 1fr));
+  gap: 0 0.8rem;
+}
+.md-typeset .waves figure {
+  max-width: none;
+  margin: 0.4em 0;
+}
 .md-typeset figcaption {
   max-width: none;
   margin: 0.5em 0 1.2em;
@@ -519,6 +530,9 @@ body,
     min-width: 7rem;
   }
   .md-typeset table:not([class]):has(th:nth-child(6)) th:nth-last-child(-n+2) {
+    min-width: 10rem;
+  }
+  .md-typeset table:not([class]):has(th:nth-child(8)) th:nth-last-child(-n+3) {
     min-width: 10rem;
   }
 }

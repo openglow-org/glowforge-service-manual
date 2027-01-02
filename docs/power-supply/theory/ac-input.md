@@ -51,7 +51,7 @@ H4 (FLINE) goes to J9 and H5 (FNEUTRAL) to J10. The rectifier works with either 
 
 </figure>
 
-Bridge BR1 rectifies the line. The capacitors behind it are small, so VRECT follows the line voltage from zero to the peak, 120 times per second at 60 Hz.
+Bridge BR1 rectifies the line. The capacitors behind it are small, so under load VRECT follows the line voltage from near zero to the peak, 120 times per second at 60 Hz. At light load they do not empty between two peaks.
 
 **Boost converter:** when Q11 and Q12 conduct, the current in choke L4 rises. When they turn off, L4 pushes its current through D302 into the bus, which is higher than the line peak. The controller switches at about 70 kHz (calculated) and shapes the current so that it follows the line voltage.
 
@@ -62,6 +62,54 @@ Bridge BR1 rectifies the line. The capacitors behind it are small, so VRECT foll
 **Current sense:** the input current flows back through R317 and R318 (0.05 Ω together). RECT_NEG is therefore **negative** against PGND, by 0.05 V per ampere.
 
 **C306** (470 µF) stores 38 J at 400 V. It sits on its own small board, 006-082, which stands on edge in two slots of Board A. The bus also goes to Board B through J506.
+
+### VRECT and the bus on the scope
+
+Measured on a working supply, REVISION 01, at 123 VAC, with the [differential probe](../test-equipment.md#differential-probe-supply-on-the-wall-outlet) on its 1/200 range.
+
+**VRECT**, tip on [A3], clip on [A1]. DC coupling, 40 V and 2 ms per division. The marker 1 at the left edge is 0 V. The more the supply draws, the deeper VRECT falls between two peaks.
+
+<div class="waves" markdown>
+
+<figure markdown class="small">
+
+[![Scope picture of VRECT in standby](../images/waveforms/vrect-standby.png)](../images/waveforms/vrect-standby.png)
+
+<figcaption markdown="span">**Standby:** 98 to 171 V, average 142 V</figcaption>
+
+</figure>
+
+<figure markdown class="small">
+
+[![Scope picture of VRECT with all rails on and no load](../images/waveforms/vrect-all-rails.png)](../images/waveforms/vrect-all-rails.png)
+
+<figcaption markdown="span">**All rails on, no load:** 43 to 171 V, average 123 V</figcaption>
+
+</figure>
+
+<figure markdown class="small">
+
+[![Scope picture of VRECT with HV on at 10 mA](../images/waveforms/vrect-hv-10ma.png)](../images/waveforms/vrect-hv-10ma.png)
+
+<figcaption markdown="span">**HV on at 10 mA:** 5 to 168 V, average 109 V</figcaption>
+
+</figure>
+
+</div>
+
+**BULK_400V**, tip on [A2], clip on [A1]. AC coupling, 2 V and 2 ms per division, average of many sweeps. A ripple much larger than this at the same load points to a worn C306.
+
+<div class="waves" markdown>
+
+<figure markdown class="small">
+
+[![Scope picture of the ripple on the 400 V bus with HV on at 10 mA](../images/waveforms/bus-ripple-hv-10ma.png)](../images/waveforms/bus-ripple-hv-10ma.png)
+
+<figcaption markdown="span">**HV on at 10 mA:** ripple of 1.1 V peak to peak at 120 Hz</figcaption>
+
+</figure>
+
+</div>
 
 ## PFC controller
 
